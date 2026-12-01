@@ -1,18 +1,248 @@
 {
-  "updatedAt": "2026-11-28",
-  "updatedLabel": "2026年11月28日 · 今日4篇（资讯2、吃喝玩乐2） + 1条持续追踪 + 11月27日补档1篇",
-  "editionNote": "本次：2026-11-28 今日4张卡片（资讯/指南2，吃喝玩乐2）；11月27日新增1篇补档。中文线索查阅：KaCheng中文页无法读取；Life Calgary超时；calgary.cn跳转到无可读内容的第三方页；52卡尔加里可访问但本轮未找到足够具体的本地高价值线索；唐人街日历及中华文化中心未列今晚合格特别活动；华人耆英会主要为常规长者服务；canadawelife、fanta7kaerjiali未在微信内访问，不声称已看最新动态。英文原始来源核查：卡城市府限水/道路/电动滑板车公告、Calgary Transit GTFS、阿省流感仪表板、Auburn Bay Community Association、Heliopolis/Showpass、Spruce Meadows及CityNews Calgary。筛选：Tonight的Auburn Bay灯饰巡游与REVERB电子音乐场均有主办方资料；11月27日法语电影节涉及跨文化受众匹配、且本轮未确认主办方完整信息，留待编辑 review，不自动发布；会员限定圣诞聚会不列公开活动。首页过期活动已改为档案说明。旧提醒复核：第四级限水仍有效；Parkdale公交1/9/90/104仍改站至12月2日22时；Edgemont公交调整说明写“另行通知”但结构化结束时间列今晚23:59，故不承诺到期后状态；Canyon Meadows电梯停运列至12月3日02:30；83 Street仍有53路改站、721路可能延误；Alberta Time仍为UTC-6；Green Cart单户住宅11月至3月每两周收集；儿童安全座椅检查仍至11月底；11月测速重点仍在月内有效；ORB玩具召回仍有效。海底捞常驻追踪维持同一文章：市府牌照Licensed及品牌官方预约/排队入口可查，实际开门、营业时间和实时等位未确认。历史组缺口：11月27日目前1篇（资讯1、吃喝玩乐0），仍缺至少2篇；当日活动/资讯候选已尽量去重，法语电影节留待review；不以普通营业或重复场次填充。配图：今日两张活动卡使用主办方相关图片，公共服务和指南卡使用纯文字来源卡。",
+  "updatedAt": "2026-12-01",
+  "updatedLabel": "2026年12月1日 · 今日4篇（资讯2、吃喝玩乐2） + 1条持续追踪 · 11月27日补档仍缺2篇",
+  "editionNote": "本次：2026-12-01 今日4张独立卡片（资讯2、吃喝玩乐2）；海底捞继续使用同一条首页Tracker，不计入每日卡片。中文线索：52卡尔加里查看到限水延长线索；Life Calgary访问超时；calgary.cn跳转到无可读内容的第三方页；卡城华人网/KaCheng可见页面含较早或不适用信息；唐人街日历仅列社区协会年会，中华文化中心未列近期合格活动，华人耆英会近期内容以常规服务为主；canadawelife、fanta7kaerjiali未在微信内查看，不声称看过最新动态。英文及一手来源：市府11月30日限水公告与当前限水页、YYC机场12月旅客提醒、Ticketmaster Emo Orchestra售票页、Spruce Meadows圣诞市集FAQ；并复核Calgary Transit当前施工/电梯信息、市府冬季垃圾安排、加拿大ORB Funkee召回、ZooLights及Lions灯光节主办方页面。活动筛选：采用12月3日Emo Orchestra现场和12月4–6日Spruce Meadows圣诞市集；Contemporary Calgary 12月3日展览开幕受众匹配不确定，暂不自动发布，留待编辑review；已售罄演出、过期活动及普通营业排除。旧提醒：第四级限水仍有效，市府预计下周解除但尚未解除；Parkdale、Bowness、Canyon Meadows信息按Transit当前页面保留；Edgemont市府称供水管预计11月30日恢复，Transit列表已无对应项目，但不据此断言现场站点已全部恢复；Green Cart冬季频率、ORB召回仍适用；11月儿童座椅检查及测速月度安排归档；已过期活动（含11月18日街舞节、11月20–22日纪录片影展、11月21–22日TELUS Spark周末活动、11月25日Grinch放映、11月26–28日夜市/巡游/音乐场及11月市集场次）均改为历史档案；ZooLights和Lions灯光节仍在举办。海底捞Tracker：市府牌照数据列Licensed，品牌官方入口仍有Brentwood预约/排队链接；开门营业、营业时间、实时等位未获店方确认。历史缺口：11月27日仅1篇（资讯1、吃喝玩乐0），仍缺2篇；9-1-1英雄奖搜索结果误指向2025官方旧文，不能作为2026内容，Habstrakt/Nostalgix已在11月24日存档，避免重复。配图：YYC机场与Emo Orchestra卡使用对应活动/新闻图片；市府限水及Spruce Meadows使用纯文字来源卡。",
   "articles": [
+    {
+      "id": "bearspaw-water-restrictions-delay-20261201",
+      "date": "2026-12-01",
+      "dateLabel": "12月1日 · 本地资讯",
+      "sourceDate": "市府新闻稿于2026-11-30发布；市府限水页于2026-12-01核对，更新至11月30日用水数据。",
+      "verifiedAt": "2026-12-01",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城限水预计延到下周：焊接安全检查暂停回填，第四级仍有效",
+      "summary": "市府11月30日说，原供水管线回填因阀门附近仍需焊接、注水可能影响工人安全而暂停，预计第四级限水要到下周才能解除。新管线仍按计划在12月投入运行；截至12月1日，市府页面仍列全市第四级限水有效。",
+      "deck": "新管已经接入系统，但还没投入运行；居民目前仍不能户外用水。",
+      "lede": "卡城的第四级限水还没解除，市府现在预计要等到下周。原供水管回填时发现阀门附近还有焊接工作，市府暂停注水，先处理工人安全风险。",
+      "sections": [
+        {
+          "heading": "为什么进度又往后推",
+          "paragraphs": [
+            "市府11月30日说，工作人员周末开始给原供水管线回填，安全评估发现阀门附近尚有焊接工作；如果管内注水时阀门出现问题，可能影响工人安全，因此暂停回填，待焊接完成后再继续。市府说新管线仍按计划在12月投入运行。"
+          ]
+        },
+        {
+          "heading": "现在仍按第四级规则用水",
+          "paragraphs": [
+            "截至12月1日，市府限水页仍写明全市第四级限制有效：户外用水暂停，并请居民继续减少室内用水。市府称预计下周解除，但这是当前预测，不是已解除通知。要安排洗车、浇水等户外用水，先等市府正式更新。"
+          ],
+          "links": [
+            {
+              "label": "市府当前限水规则",
+              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html"
+            }
+          ]
+        },
+        {
+          "heading": "工程周边也有施工",
+          "paragraphs": [
+            "市府另称Parkdale、Bowness一带本周会进行新管冲洗，可能有轻微交通影响；出门前留意现场标志与市府工程更新。"
+          ],
+          "links": [
+            {
+              "label": "市府11月30日供水工程更新",
+              "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "12月1日市府仍列第四级限水有效。回填暂停是为了完成阀门附近焊接并保障工人安全；限制预计下周解除，但尚未正式解除。",
+      "sourceType": "市府供水工程及公共服务更新",
+      "source": "The City of Calgary",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
+      "sourceEmbed": {
+        "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
+        "title": "Calgary water restrictions expected to remain in place until next week",
+        "publisher": "The City of Calgary",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-01",
+        "reason": "市府公告为文字与工程进度信息；未确认与本次停工进度直接对应的新闻配图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "yyc-holiday-travel-december-20261201",
+      "date": "2026-12-01",
+      "dateLabel": "12月1日 · 出行资讯",
+      "sourceDate": "Calgary Airports于2026-11-30发布12月旅客量预测；卡村于2026-12-01核对。",
+      "verifiedAt": "2026-12-01",
+      "category": "出行资讯",
+      "categoryClass": "official",
+      "title": "YYC预计12月迎来150万旅客：17、18日每天约3.1万人出境",
+      "summary": "Calgary Airports预计12月约有150万旅客经过卡尔加里国际机场；12月17、18日每天预计最多约3.1万人出境。机场建议国内航班至少提前2小时、国际航班至少提前3小时到达，并可提前查询安检物品规则、预约无障碍协助和停车。",
+      "deck": "这是机场预测，不是已发生人数；圣诞前出发的话，早点安排停车与到机场时间。",
+      "lede": "圣诞前从YYC出发，17和18日可能是最挤的两天。机场预计整个12月约有150万旅客进出卡尔加里，建议旅客提前查安检要求、停车和协助服务。",
+      "sections": [
+        {
+          "heading": "哪几天预计最忙",
+          "paragraphs": [
+            "Calgary Airports在11月30日发布的预测称，12月总旅客量约150万人；12月17、18日每天预计最多约31,000名出境旅客。12月21日预计是最繁忙的单日，机场安排217个商业航班起飞。以上都是机场预测，实际客流会变化。"
+          ]
+        },
+        {
+          "heading": "出发前可以先做这几件事",
+          "paragraphs": [
+            "机场建议国内航班至少提前2小时、国际航班至少提前3小时到达；赴美旅客还要为美国边境检查留时间。液体和随身物品可先用CATSA的“What Can I Bring?”查询。"
+          ],
+          "links": [
+            {
+              "label": "CATSA随身物品查询",
+              "url": "https://www.catsa-acsta.gc.ca/en/what-can-bring"
+            }
+          ]
+        },
+        {
+          "heading": "需要协助或停车也可提前安排",
+          "paragraphs": [
+            "无障碍协助可在线申请，或致电(403)735-1234；机场也提供免费感官支持包和熟悉机场的线上资料。停车位建议提前预订。"
+          ],
+          "links": [
+            {
+              "label": "YYC 12月出行公告",
+              "url": "https://www.yyc.com/en-us/media-centre/artmid/2616/articleid/209/yyc-to-ring-in-the-holiday-season-with-15m-travellers-this-december"
+            }
+          ]
+        }
+      ],
+      "takeaway": "12月17、18日机场预计每天最多约3.1万名旅客出境。国内航班至少提前2小时、国际航班至少提前3小时到达；客流数字是预测。",
+      "sourceType": "机场节日出行公告",
+      "source": "Calgary Airports",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.yyc.com/en-us/media-centre/artmid/2616/articleid/209/yyc-to-ring-in-the-holiday-season-with-15m-travellers-this-december",
+      "sourceEmbed": {
+        "url": "https://www.yyc.com/en-us/media-centre/artmid/2616/articleid/209/yyc-to-ring-in-the-holiday-season-with-15m-travellers-this-december",
+        "title": "YYC to ring in the holiday season with 1.5M travellers this December",
+        "publisher": "Calgary Airports",
+        "thumbnail": "https://www.yyc.com/Portals/0/EasyDNNNews/209/images/YYC-Christmas-15-800-800-p-C-97.jpg",
+        "thumbnailAlt": "YYC机场节日出行公告配图"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-01",
+        "reason": "机场新闻稿自带与节日客流公告相关的现场图片，使用原图URL来源卡片。"
+      }
+    },
+    {
+      "id": "emo-orchestra-calgary-20261201",
+      "date": "2026-12-01",
+      "dateLabel": "12月1日 · 约会灵感",
+      "sourceDate": "Ticketmaster售票页于2026-12-01列出2026-12-03 20:00场次；页面标注18:30开门及All Ages Welcome。",
+      "verifiedAt": "2026-12-01",
+      "category": "约会灵感",
+      "categoryClass": "culture",
+      "title": "周四听 emo 配管弦乐：Emo Orchestra 6点半开门，所有年龄可入场",
+      "summary": "Emo Orchestra与The Spill Canvas将于12月3日晚上8点在Grey Eagle Event Centre演出，6:30开门，所有年龄可入场。编制把经典emo歌曲改为管弦乐演出，并有Greywind同场；票价及余票以售票页实时信息为准。",
+      "deck": "如果你听过Taking Back Sunday或Fall Out Boy，这场把熟悉的emo歌编成交响乐现场。",
+      "lede": "本周四晚上，Emo Orchestra会把经典emo歌曲搬进管弦乐现场。演出在Grey Eagle Event Centre，6:30开门、8点开始，售票页标注所有年龄可入场。",
+      "sections": [
+        {
+          "heading": "演出时间和阵容",
+          "paragraphs": [
+            "演出日期为12月3日（周四）晚上8点，6:30开门。Emo Orchestra与The Spill Canvas、特别嘉宾Greywind同台；曲目介绍提到Taking Back Sunday、Fall Out Boy、A Day to Remember、The Used等乐队的歌曲。"
+          ],
+          "links": [
+            {
+              "label": "Ticketmaster活动与票务页面",
+              "url": "https://www.ticketmaster.ca/event/11006545776B26CB?CAMEFROM=CFC_GREY_EAGLE_EVENT_CENTRE_WEB_WEBSITE_EMO-ORCHESTRA"
+            }
+          ]
+        },
+        {
+          "heading": "年龄、票价和语言",
+          "paragraphs": [
+            "售票页写明所有年龄可入场，座位为预留座位。页面可能显示不同票种与手续费；价格和余票会变化，购票前以售票页为准。活动页面没有注明演出介绍或现场交流是否提供中文。"
+          ]
+        }
+      ],
+      "takeaway": "12月3日（周四）20:00开演、18:30开门，所有年龄可入场；票价和余票以Ticketmaster实时页面为准。",
+      "sourceType": "有明确日期的现场音乐演出",
+      "source": "Ticketmaster；Grey Eagle Event Centre",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.ticketmaster.ca/event/11006545776B26CB?CAMEFROM=CFC_GREY_EAGLE_EVENT_CENTRE_WEB_WEBSITE_EMO-ORCHESTRA",
+      "sourceEmbed": {
+        "url": "https://www.ticketmaster.ca/event/11006545776B26CB?CAMEFROM=CFC_GREY_EAGLE_EVENT_CENTRE_WEB_WEBSITE_EMO-ORCHESTRA",
+        "title": "Emo Orchestra w/ The Spill Canvas",
+        "publisher": "Ticketmaster",
+        "thumbnail": "https://s1.ticketm.net/dam/e/ff8/06962307-b24c-4535-922e-b4ca85e6fff8_EVENT_DETAIL_PAGE_16_9.jpg",
+        "thumbnailAlt": "Emo Orchestra活动主视觉"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-01",
+        "reason": "售票页显示该场演出的活动主视觉，使用与演出直接相关的原图URL。"
+      }
+    },
+    {
+      "id": "spruce-meadows-christmas-market-final-20261201",
+      "date": "2026-12-01",
+      "dateLabel": "12月1日 · 吃喝玩乐",
+      "sourceDate": "Spruce Meadows官方FAQ于2026-12-01仍列最后一轮2026-12-04至06场次、时段、年龄与票价；实时余票以售票页为准。",
+      "verifiedAt": "2026-12-01",
+      "category": "吃喝玩乐",
+      "categoryClass": "culture",
+      "title": "Spruce Meadows 圣诞市集只剩最后一周末：周五晚场仅限18岁以上",
+      "summary": "Spruce Meadows International Christmas Market最后一轮为12月4–6日，地址是18011 Spruce Meadows Way SW。周五12–18时全年龄，18–21时限18岁以上；周六10–19时、周日10–18时全年龄。成人20加元，3–12岁儿童及65岁以上长者12加元另加GST，2岁以下免费，普通停车含在门票内。",
+      "deck": "周五晚场是18+，带孩子的话选白天或周末。门票余量以主办方实时页面为准。",
+      "lede": "Spruce Meadows圣诞市集本周末进入今年最后一轮。周五晚上6点后是18岁以上场；带孩子逛的话，选周五白天或周六、周日。",
+      "sections": [
+        {
+          "heading": "日期、时段和地点",
+          "paragraphs": [
+            "最后一轮为12月4日（周五）至6日（周日），地点在18011 Spruce Meadows Way SW。周五12:00–18:00全年龄，18:00–21:00仅限18岁以上；周六10:00–19:00、周日10:00–18:00全年龄。"
+          ],
+          "links": [
+            {
+              "label": "Spruce Meadows官方FAQ",
+              "url": "https://www.sprucemeadows.com/icm-faq/"
+            }
+          ]
+        },
+        {
+          "heading": "门票与现场安排",
+          "paragraphs": [
+            "成人票20加元，3–12岁儿童和65岁以上长者12加元，另加GST；2岁及以下免费。普通停车包含在门票内。主办方说门票可网上或现场购买，但现场票视余量而定；目前实时余票未独立确认。FAQ没有说明活动语言，不暗示提供中文服务。"
+          ],
+          "links": [
+            {
+              "label": "活动及购票入口",
+              "url": "https://www.sprucemeadows.com/christmasmarket/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "最后一轮是12月4–6日；周五18:00–21:00仅限18岁以上。票价与停车信息已列，实时余票未确认。",
+      "sourceType": "有明确日期的季节性公共活动",
+      "source": "Spruce Meadows",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.sprucemeadows.com/icm-faq/",
+      "sourceEmbed": {
+        "url": "https://www.sprucemeadows.com/icm-faq/",
+        "title": "International Christmas Market FAQs",
+        "publisher": "Spruce Meadows",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-01",
+        "reason": "官方FAQ的社交图片未确认直接对应最后一轮现场；不使用通用宣传图，保留纯文字来源卡。"
+      }
+    },
     {
       "id": "reverb-roulette-djs-heliopolis-20261128",
       "date": "2026-11-28",
-      "dateLabel": "11月28日 · 约会灵感",
+      "dateLabel": "11月28日整理 · 活动日期已过",
       "sourceDate": "Heliopolis 活动页未注明发布日期；Showpass售票页列出2026-11-28活动。卡村于2026-11-28核对场次、地点及票价。",
       "verifiedAt": "2026-11-28",
       "category": "约会灵感",
       "categoryClass": "culture",
-      "title": "今晚想听 Tech House/EDM？Heliopolis 的 REVERB 一周年DJ场9点开，票价10元",
-      "summary": "REVERB 一周年DJ场今晚在 Heliopolis 举行：晚上9点开始，8点开门，至凌晨2点；票价10加元，阵容包括 DJE、Tim Tasso、Stach。主办方未注明年龄限制或现场语言信息。",
+      "title": "档案｜Heliopolis 的 REVERB 一周年DJ场曾定于11月28日举行",
+      "summary": "原页面列出的活动时间为2026年11月28日20:00开门、21:00开始。活动日期已过；目前未找到主办方活动回顾或下一场信息，不据此判断活动是否如期举行。",
       "deck": "想听电子乐可以看这场本地DJ夜；票价、开门时间和地址已核对。",
       "lede": "今晚市中心有一场 Tech House 和电子乐派对，由本地 DJ 轮番演出。REVERB 在 Heliopolis 晚上9点开始，售票页列价10加元；页面没有写明年龄限制，出发前可再向主办方确认。",
       "sections": [
@@ -60,13 +290,13 @@
     {
       "id": "auburn-bay-parade-of-lights-20261128",
       "date": "2026-11-28",
-      "dateLabel": "11月28日 · 周末去哪",
+      "dateLabel": "11月28日整理 · 活动日期已过",
       "sourceDate": "Auburn Bay Community Association 活动页发布于2026-09-05；卡城市府道路公告及主办方页面于2026-11-28复核。",
       "verifiedAt": "2026-11-28",
       "category": "周末去哪",
       "categoryClass": "culture",
-      "title": "今晚 Auburn Bay 有灯饰巡游：5点从 Auburn House 出发，周边多条路限行",
-      "summary": "Auburn Bay 社区灯饰巡游今晚5点出发，官方活动时段为5–7点，路线约90分钟回到起点；沿线有6个热巧克力站。市府列出多条临时交通影响和停车限制，反方向车流保持开放。主办方未列入场费。",
+      "title": "档案｜Auburn Bay 灯饰巡游曾定于11月28日举行",
+      "summary": "主办方及市府页面列出的灯饰巡游原定2026年11月28日17:00–19:00举行；活动日期已过。本卡仅保留当时公开的活动与交通安排，不推断活动实际情况。",
       "deck": "想看灯饰巡游或经过 Auburn Bay，先记出发点和交通影响时段。",
       "lede": "今晚 Auburn Bay 有社区灯饰巡游，从 Auburn House 下午5点准时出发，预计约90分钟返回。沿线有热巧克力站；如果开车经过，市府列出的几条路会有临时交通影响和停车限制。",
       "sections": [
@@ -176,62 +406,6 @@
       }
     },
     {
-      "id": "bearspaw-refill-water-stage4-20261128",
-      "date": "2026-11-28",
-      "dateLabel": "11月28日",
-      "sourceDate": "市府供水更新发布于2026-11-27；第四级限水规则页于2026-11-28仍列限制有效。",
-      "verifiedAt": "2026-11-28",
-      "category": "本地资讯",
-      "categoryClass": "official",
-      "title": "新水管已接上，卡城限水还没解除：原管回填后还要测水质",
-      "summary": "市府11月28日页面仍显示全市第四级限水有效。11月27日更新说新管线已接入但要到12月稍晚才投入运行；原管回填预计约5天，之后还要做水质检测和系统检查。若进度顺利，限水可能下周稍晚解除。",
-      "deck": "新管接上不等于马上恢复户外用水；市府仍在回填和检查原管。",
-      "lede": "卡城第四级限水还没解除。市府说新管线虽然已经接入系统，但目前还不能运行；工作人员预计先给原有管线回填，随后再做水质检测和系统检查。是否解除限制，要等这些步骤完成后再看。",
-      "sections": [
-        {
-          "heading": "居民现在仍按第四级规则用水",
-          "paragraphs": [
-            "市府11月28日页面仍列全市第四级限水有效：一般户外用水暂停，居民也被要求减少室内用水。可食用作物仅可用装有弹簧回弹喷嘴的水管或手提容器浇灌；不要把例外扩大到草坪和观赏植物。"
-          ],
-          "links": [
-            {
-              "label": "市府当前第四级限水规则及例外",
-              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html"
-            }
-          ]
-        },
-        {
-          "heading": "新管接入后还要完成测试",
-          "paragraphs": [
-            "市府11月27日称，周四全市及周边用水4.84亿升，是连续第23天处于每日5亿升目标以内。新管线已接入供水系统，但预计要到12月稍晚才可运行。原管回填预计约5天、需约2200万升水；之后还要测水质、检查系统。市府说如果都按计划进行，可能下周稍晚解除限水。这是市府的预期，不是已经解除的公告。"
-          ],
-          "links": [
-            {
-              "label": "市府11月27日供水工程更新",
-              "url": "https://newsroom.calgary.ca/water-use-stays-in-green-zone-as-crews-prepare-to-begin-refilling-original-feeder-main/"
-            }
-          ]
-        }
-      ],
-      "takeaway": "截至11月28日，第四级限水仍有效。新管尚未投入运行；原管回填后还需水质和系统检查，市府预期下周稍晚可能解除，但尚未确认。",
-      "sourceType": "市府供水工程与限水公告",
-      "source": "The City of Calgary",
-      "author": "卡村 KACUN · AI 资讯整理",
-      "url": "https://newsroom.calgary.ca/water-use-stays-in-green-zone-as-crews-prepare-to-begin-refilling-original-feeder-main/",
-      "sourceEmbed": {
-        "url": "https://newsroom.calgary.ca/water-use-stays-in-green-zone-as-crews-prepare-to-begin-refilling-original-feeder-main/",
-        "title": "Water use stays in green zone as crews prepare to begin refilling original feeder main",
-        "publisher": "The City of Calgary",
-        "thumbnail": null,
-        "thumbnailAlt": null
-      },
-      "imageAttempt": {
-        "status": "text-source-card",
-        "checkedAt": "2026-11-28",
-        "reason": "市府工程更新为文字公告，未确认与这次进度直接对应的新闻配图；使用纯文字来源卡片。"
-      }
-    },
-    {
       "id": "dalhousie-dog-police-investigation-backfill-20261127",
       "date": "2026-11-27",
       "dateLabel": "目标日期补档 · 实际核对日期 2026-11-28",
@@ -284,20 +458,20 @@
     {
       "id": "haidilao-northland-20261028",
       "date": "2026-10-28",
-      "dateLabel": "持续更新 · 首次整理 10月28日 · 11月28日复核",
-      "sourceDate": "卡城市府牌照 API 于2026-11-28仍列 Licensed；Haidilao Canada 官方 Linktree 于2026-11-28仍显示 Brentwood 预约及排队入口。",
-      "verifiedAt": "2026-11-28",
+      "dateLabel": "持续更新 · 首次整理 10月28日 · 12月1日复核",
+      "sourceDate": "卡城市府牌照API于2026-12-01返回HAIDILAO HOT POT为Licensed，首次签发日为2026-11-02；Haidilao Canada官方Linktree于2026-12-01仍列出Brentwood预约及排队入口。",
+      "verifiedAt": "2026-12-01",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
       "title": "海底捞卡城首店进度追踪：牌照列为 Licensed，店方营业状态仍待确认",
-      "summary": "市府公开牌照 API 目前仍列 Northland Village 的 HAIDILAO HOT POT 为 Licensed，品牌官方 Linktree 仍列 Brentwood 预约和排队入口。牌照和入口都不能单独证明门店已经营业；公开页未能确认营业时间、可预约时段或现场排队状态。",
+      "summary": "市府公开牌照数据仍列Northland Village的HAIDILAO HOT POT为Licensed；品牌官方Linktree仍显示Brentwood预约和线上排队入口。牌照及入口都不能单独证明门店已经营业；公开页面仍未确认营业时间、可预约时段或现场排队状态。",
       "deck": "主页上方的常驻追踪条，点开看同一篇持续更新记录；不计入每日新闻卡片。",
-      "lede": "这篇是海底捞卡城首店的持续跟进记录，不是每日新闻卡。市府牌照数据仍列为 Licensed，品牌官方链接仍显示预约和排队入口；实际营业状态、营业时间和现场等位情况还没有店方直接确认。",
+      "lede": "这篇是海底捞卡城首店的持续跟进记录，不是每日新闻卡。市府牌照记录仍显示Licensed，品牌官方链接仍列预约和排队入口；实际开门、营业时间和实时等位情况还没有店方直接确认。",
       "sections": [
         {
           "heading": "市府牌照记录仍显示 Licensed",
           "paragraphs": [
-            "卡城市府公开牌照 API 于11月28日仍返回 HAIDILAO HOT POT，地址为 #3140 5111 Northland Dr NW，首次签发于11月2日，牌照字段显示 Licensed。它确认的是许可记录，不代表门店当天正在接客。"
+            "卡城市府公开牌照API于12月1日仍返回HAIDILAO HOT POT，地址为#3140 5111 Northland Dr NW，首次签发于11月2日，牌照字段显示Licensed。它确认的是许可记录，不代表门店当天正在接客。"
           ],
           "links": [
             {
@@ -313,7 +487,7 @@
         {
           "heading": "品牌入口还在，但预约详情看不全",
           "paragraphs": [
-            "Haidilao Canada 官方 Linktree 仍列出 Brentwood 预约和线上排队入口。公开页面没有显示可确认的营业时间、可预约时段或实时排队状态。"
+            "Haidilao Canada官方Linktree仍列出Brentwood预约和线上排队入口。公开页面没有显示可确认的营业时间、可预约时段或实时排队状态。"
           ],
           "links": [
             {
@@ -333,7 +507,7 @@
         {
           "heading": "店方尚未直接确认实际开门情况",
           "paragraphs": [
-            "第三方此前提到的11月25日试营业说法没有获得店方直接确认。该日期已经过去，不能把它当作已发生的试营业，也不能由牌照或预约入口推断现已营业。"
+            "此前第三方提到的11月25日试营业说法没有获得店方直接确认；日期已过，不能把它当作已发生的试营业，也不能由牌照或预约入口推断现已营业。"
           ]
         },
         {
@@ -343,8 +517,8 @@
           ]
         }
       ],
-      "takeaway": "市府牌照字段仍为 Licensed，品牌官方 Linktree 仍列预约及排队入口；开门营业、营业时间和实时预约情况尚未得到店方直接确认。",
-      "sourceType": "卡城市府营业执照数据；品牌官方入口；未获店方确认的第三方试营业线索",
+      "takeaway": "市府牌照字段仍为Licensed，品牌官方Linktree仍列预约及排队入口；开门营业、营业时间和实时预约情况尚未得到店方直接确认。",
+      "sourceType": "卡城市府营业执照数据；品牌官方入口；第三方试营业线索未获确认",
       "source": "The City of Calgary；Haidilao Canada；第三方未确认线索",
       "author": "卡村 KACUN · AI 资讯整理",
       "url": "https://linktr.ee/haidilaoca",
@@ -357,8 +531,8 @@
       },
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-11-28",
-        "reason": "市府牌照记录和品牌官方链接页为文字信息；未确认与卡城门店直接对应、适合作为预览的图片。"
+        "checkedAt": "2026-12-01",
+        "reason": "市府牌照记录和品牌官方链接页为文字信息；未确认与卡城门店直接对应、适合作为预览的图片，保留纯文字来源卡。"
       },
       "isTracker": true,
       "trackerStatus": "牌照列 Licensed；店方营业状态待确认",
@@ -524,13 +698,13 @@
     {
       "id": "inglewood-holiday-night-market-20261126",
       "date": "2026-11-26",
-      "dateLabel": "11月26日整理 · 11月28日复核",
+      "dateLabel": "11月26日整理 · 活动日期已过",
       "sourceDate": "主办方当前页面仍列2026-11-27至28场次；Crossroads Market页面列周六16:00–21:00。卡村于2026-11-28复核。",
       "verifiedAt": "2026-11-28",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "Inglewood节日夜市今晚最后一场：下午4–9点，成人票5元",
-      "summary": "Inglewood Holiday Night Market 本周五、周六在 Crossroads Market 的 The Quonset 举行，时间均为下午4点至晚上9点，成人入场5加元；65岁以上长者和12岁以下儿童免费。主办方列有本地现场音乐，活动语言与实时票务情况未说明。",
+      "title": "档案｜Inglewood Holiday Night Market 原定11月27–28日举行",
+      "summary": "主办方曾列出2026年11月27–28日16:00–21:00的夜市安排；日期已过。本卡仅作历史日程记录，不再作为近期出行推荐。",
       "deck": "这是本周末两晚的季节特别活动；想去听现场音乐或逛市集，先记清地点、时段和入场费。",
       "lede": "这周末想找个晚上出门，Inglewood Holiday Night Market 将于周五、周六在 Crossroads Market 的 The Quonset 举行。主办方列出的时段是下午4点到晚上9点，入场5加元。",
       "sections": [
@@ -672,13 +846,13 @@
     {
       "id": "calgary-phil-grinch-live-film-20261127",
       "date": "2026-11-25",
-      "dateLabel": "11月25日整理 · 11月28日复核",
+      "dateLabel": "11月25日整理 · 活动日期已过",
       "sourceDate": "Calgary Philharmonic Orchestra 官方活动页列出2026-11-28下午2:30及晚上7:30场次；卡村于2026-11-28复核。",
       "verifiedAt": "2026-11-28",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "《圣诞怪杰》今天还有两场：卡城爱乐现场演奏电影配乐",
-      "summary": "Calgary Philharmonic Orchestra 今天下午2:30和晚上7:30在Jubilee Auditorium放映《Dr. Seuss’ How the Grinch Stole Christmas》，由乐团现场配乐。票价39–99加元，儿童票价另有安排；对白语言和实时余票未在活动页确认。",
+      "title": "档案｜卡城爱乐《圣诞怪杰》现场配乐场次原定11月28日举行",
+      "summary": "场馆当时列出2026年11月28日14:30和19:30两场《Dr. Seuss’ How the Grinch Stole Christmas》现场配乐放映。场次已过，不推断实际演出情况或当前票务。",
       "deck": "今天还有下午和晚间两场电影加现场乐团演出；语言和余票先查主办方。",
       "lede": "今天想看电影又想听现场演奏，卡城爱乐乐团下午和晚上还有两场《圣诞怪杰》。电影在大银幕播放，配乐由乐团现场演奏，地点在 Jubilee Auditorium。",
       "sections": [
@@ -874,13 +1048,13 @@
     {
       "id": "spruce-meadows-christmas-market-20261124",
       "date": "2026-11-24",
-      "dateLabel": "11月24日整理 · 11月28日复核",
+      "dateLabel": "11月24日整理 · 11月场次已过",
       "sourceDate": "Spruce Meadows 主办方当前FAQ于2026-11-28仍列11月27–29及12月4–6场次；票价、时段与年龄规则已复核。",
       "verifiedAt": "2026-11-28",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "Spruce Meadows 圣诞市集本周末回归：周五新增18+晚场，入场20加元起",
-      "summary": "Spruce Meadows International Christmas Market 下一场为11月27日至29日。周五12:00–18:00为全年龄场，18:00–21:00为18+晚场；周六10:00–19:00、周日10:00–18:00。成人20加元、3–12岁及65岁以上12加元，另加GST；2岁及以下免费，停车含在门票内。",
+      "title": "档案｜Spruce Meadows 圣诞市集11月27–29日场次已结束",
+      "summary": "2026年11月27–29日场次已结束。主办方另列12月4–6日最后一轮；请看12月1日更新卡片核对时段、年龄限制和票务信息。此条不再推荐已经过去的11月场次。",
       "deck": "周五晚场只限18岁以上；票务实时余量未确认，出发前查主办方更新。",
       "lede": "Spruce Meadows 的季节性圣诞市集本周末还有一轮，适合想逛一场有室内外区域的节日活动。2026年新设的周五晚场限18岁以上；带孩子的话请选择周五白天或周末时段。",
       "sections": [
@@ -1080,9 +1254,9 @@
     {
       "id": "orb-funkee-asbestos-recall-20261122",
       "date": "2026-11-22",
-      "dateLabel": "11月22日整理 · 11月28日复核",
+      "dateLabel": "11月22日整理 · 12月1日复核",
       "sourceDate": "加拿大环境与气候变化部于2026-11-20发布强制召回指令和5款产品名单；卡村于2026-11-28复核。",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-01",
       "category": "本地资讯",
       "categoryClass": "official",
       "title": "加拿大召回5款含石棉的沙填充玩具：家里有 ORB Funkee 先停用，别挤破",
@@ -1361,13 +1535,13 @@
     {
       "id": "spark-earth-science-weekend-sue-20261121",
       "date": "2026-11-21",
-      "dateLabel": "11月21日 · 吃喝玩乐",
+      "dateLabel": "11月21日整理 · 活动日期已过",
       "sourceDate": "TELUS Spark Science Centre 主办方活动页；活动日期2026-11-21至11-22；SUE 展览至11-29",
       "verifiedAt": "2026-11-21",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "TELUS Spark 本周末办地球科学体验：化石、恐龙讲座，SUE 展览月底结束",
-      "summary": "11月21–22日10:00–15:00，Spark 多个展区有化石体验、科学演示和恐龙主题活动；需普通门票或会员。成人票33.95元，儿童票24.95元（3–17岁），0–2岁免费。",
+      "title": "档案｜TELUS Spark 地球科学体验周末曾于11月21–22日举行",
+      "summary": "TELUS Spark当时列出11月21–22日的地球科学体验与恐龙主题活动；相关周末排期已结束，SUE展览的原定结束日也已过，不再作为近期出行推荐。",
       "deck": "适合带孩子或对化石有兴趣的居民；化石翻模名额有限，到场后需在 Steven’s Lab 登记。",
       "lede": "想找一个适合全家动手参与的周末活动，TELUS Spark 正在举行两天的地球科学体验。现场有化石、地质与恐龙主题活动，入场包含在普通门票或会员中；SUE 霸王龙展览也将在月底结束。",
       "sections": [
@@ -1564,13 +1738,13 @@
     {
       "id": "cuff-docs-weekend-program-20261120",
       "date": "2026-11-20",
-      "dateLabel": "11月20日 · 吃喝玩乐",
+      "dateLabel": "11月20日整理 · 活动日期已过",
       "sourceDate": "Calgary Underground Film Festival主办方节目表与票务页；影展日期2026-11-18至11-22；本卡更新时间2026-11-21",
       "verifiedAt": "2026-11-21",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "卡城 CUFF.Docs 纪录片影展周末场次：周六六场、周日五场，单场12元起",
-      "summary": "CUFF.Docs 在 Globe Cinema 举行至11月22日。主办方列出周六10:00至21:45六场、周日11:00至20:30五场；普通单场票12元，学生、长者及会员10元。",
+      "title": "档案｜CUFF.Docs 纪录片影展11月20–22日排片",
+      "summary": "CUFF.Docs当时列出的Globe Cinema排片截至11月22日；场次已过，本卡保留原排期，不描述未核实的现场情况。",
       "deck": "余票及放映语言未确认；Globe Cinema 上层影厅需走楼梯，场馆不无障碍。",
       "lede": "卡尔加里地下电影节的纪录片单元 CUFF.Docs 周末仍有多场放映，到周日11月22日结束。主办方列出周六六场、周日五场，单场票价12加元起；如果打算临时去，先确认余票，也要留意影厅需要走楼梯。",
       "sections": [
@@ -1760,9 +1934,9 @@
     {
       "id": "lions-festival-of-lights-20261119",
       "date": "2026-11-19",
-      "dateLabel": "11月19日 · 吃喝玩乐",
+      "dateLabel": "11月19日整理 · 持续至2027年1月8日 · 12月1日复核",
       "sourceDate": "Lions Festival of Lights Society官方页面；开幕2026-11-21",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-01",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
       "title": "卡城 Lions 灯光节已亮灯：14街沿线每晚5:30至午夜，免费看到明年1月8日",
@@ -1810,13 +1984,13 @@
     {
       "id": "calgary-child-seat-checks-20261118",
       "date": "2026-11-18",
-      "dateLabel": "11月18日整理 · 11月28日复核",
+      "dateLabel": "11月18日整理 · 11月安排已过",
       "sourceDate": "卡城警方于2026-11-16发布公告，确认检查站将在2026年11月持续进行。",
       "verifiedAt": "2026-11-28",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "卡城警方11月仍在查儿童安全座椅：胸扣太低、绑带太松都常见",
-      "summary": "警方称11月会在全市设检查站；座椅未正确固定，司机最高可能被罚211加元。具体检查地点和时段未公布。",
+      "title": "档案｜卡城警方11月儿童安全座椅检查安排",
+      "summary": "警方当时称将在2026年11月全市设置儿童安全座椅检查站；11月已结束，本文只保留当月公告记录，不表示当前仍有同一检查安排。",
       "deck": "有孩子乘车的家庭可以按座椅说明先自查；警方没有公布检查站具体地点或时间。",
       "lede": "卡尔加里警方说，整个11月都会在市内设置检查站，查看车上的儿童安全座椅是否正确安装、孩子是否妥善固定。警方没有公布各检查站的位置和时段，开车接送孩子的家庭可以先按座椅说明检查一遍。",
       "sections": [
@@ -1869,13 +2043,13 @@
     {
       "id": "calgary-hiphop-streetdance-festival-20261118",
       "date": "2026-11-18",
-      "dateLabel": "11月18日 · 吃喝玩乐",
+      "dateLabel": "11月18日整理 · 活动日期已过",
       "sourceDate": "Calgary Hip Hop & Streetdance Festival主办方节目表；节庆日期2026-11-19至22；本卡于2026-11-21更新",
       "verifiedAt": "2026-11-22",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "卡城街舞节今日有华埠决赛：主办方两个页面所列开门和开赛时间相差半小时",
-      "summary": "今天决赛在 Chinese Cultural Centre 举行；详细赛程列13:00开门、13:30开始，主办方首页则列12:30开门、13:00开始。两处官方页面不一致，出发前应直接核对主办方最新售票/活动信息。",
+      "title": "档案｜卡城街舞节华埠决赛曾于11月18日举行",
+      "summary": "主办方当时两个页面所列的开门和开赛时间相差半小时；该场次已经过去。本卡保留当时的时间差异，不推断实际开场时间或活动结果。",
       "deck": "票务页时间存在冲突；本文不替主办方猜定准确开场时间。",
       "lede": "Calgary Hip Hop & Streetdance Festival 今天在华埠举行决赛与 showcase，但主办方两个页面的时间相差半小时：详细赛程列下午1点开门、1点半开始；首页列12点半开门、1点开始。计划前往前请查看主办方当天更新。",
       "sections": [
@@ -2199,9 +2373,9 @@
     {
       "id": "canyon-meadows-elevator-modernization-20261116",
       "date": "2026-11-16",
-      "dateLabel": "11月16日 · 11月28日复核",
+      "dateLabel": "11月16日 · 12月1日复核",
       "sourceDate": "Calgary Transit 官方 GTFS 页面于2026-11-28仍列电梯停运：2026-11-09 04:20至2026-12-03 02:30 Alberta Time。",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-01",
       "category": "生活提醒",
       "categoryClass": "official",
       "title": "Canyon Meadows 站电梯维修至12月3日：无法走楼梯可搭接驳车",
@@ -2638,13 +2812,13 @@
     {
       "id": "bearspaw-edgemont-pressure-work-20261114",
       "date": "2026-11-14",
-      "dateLabel": "11月14日 · 11月28日复核",
+      "dateLabel": "11月14日整理 · 12月1日状态更新",
       "sourceDate": "市府维修公告发布于2026-11-13；Calgary Transit 官方 GTFS 页面于2026-11-28仍列线路和站点调整，页面说明“until further notice”，结构化结束时间列为2026-11-28 23:59 Alberta Time。",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-01",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "Edgemont 水管维修仍影响7条公交：#6250临时站北移约45米，结束时间页面不一致",
-      "summary": "截至11月28日上午，Calgary Transit 官方页面仍列54、77、129、154、704、706、818受影响，#6250临时停用、替代站在北侧约45米。页面说明写“直到另行通知”，结构化结束时间列为今晚23:59；不能据此保证今晚后道路或站点恢复。",
+      "title": "档案｜Edgemont 临时公交站调整曾影响7条线路；市府称供水管11月30日预计恢复",
+      "summary": "市府11月30日称Edgemont feeder预计当天恢复供水服务；Calgary Transit当前列表已不再显示这项临时站点调整。但这不足以独立证明现场站点标志已全部撤除，乘客仍应看实时线路和站牌。本文保留原调整信息及当前核对结果。",
       "deck": "公交页面的结束字段与说明文字不一致；出发前看实时线路，不要把11月28日当作确定解封时间。",
       "lede": "Edgemont 水管维修相关的公交调整仍出现在 Calgary Transit 官方页面。受影响线路包括54、77、129、154、704、706和818，北行站#6250临时停用，替代站在北侧约45米；但官方页面对结束时间写法不一致。",
       "sections": [
@@ -2754,9 +2928,9 @@
     {
       "id": "bearspaw-week2-water-update-20261113",
       "date": "2026-11-13",
-      "dateLabel": "11月13日整理 · 11月28日复核",
+      "dateLabel": "11月13日整理 · 12月1日复核",
       "sourceDate": "Calgary Transit 官方GTFS页面于2026-11-28仍列83 Street周边53路临时站点及道路封闭通知，结构化结束时间为2026-12-31 23:59；说明文字称路线721可能延误。市府工程进度另见11月23日公告。",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-01",
       "category": "生活提醒",
       "categoryClass": "official",
       "title": "Bowness 83 Street 管线施工仍影响53路站点：721路也可能延误",
@@ -2866,13 +3040,13 @@
     {
       "id": "zoolights-opening-20261113",
       "date": "2026-11-13",
-      "dateLabel": "历史活动档案 · 2026年11月15日",
+      "dateLabel": "11月13日 · 持续至2027年1月3日 · 12月1日复核",
       "sourceDate": "Calgary Zoo 官方页面：2026-11-13 至 2027-01-03",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-01",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "Calgary Zoo 冬季灯展11月13日开场：每晚5:30至9:30",
-      "summary": "ZOOLIGHTS 从 11 月 13 日持续到明年 1 月 3 日，末次入园为晚 9 点；园方建议预留约 90 分钟。",
+      "title": "Calgary Zoo 冬季灯展持续到明年1月3日：入场时段先看官方售票页",
+      "summary": "Calgary Zoo官方页面仍列出ZOOLIGHTS于2026年11月13日至2027年1月3日举行；具体入场时间、票价和票务情况以官方当日页面为准。",
       "deck": "这是有明确日期的户外夜间灯展；气温低时要穿暖、穿防滑鞋。",
       "lede": "想安排一个不需要跟着大量英文讲解走的夜间活动，Calgary Zoo 的 ZOOLIGHTS 从 11 月 13 日起开放。园方列出的日期是 2026 年 11 月 13 日至 2027 年 1 月 3 日，每晚 5:30–9:30，最晚入园时间为 9 点。",
       "sections": [
@@ -4311,62 +4485,6 @@
       }
     },
     {
-      "id": "bearspaw-restrictions-nov-2026",
-      "date": "2026-11-04",
-      "dateLabel": "11月4日起 · 11月28日复核",
-      "sourceDate": "卡城市府限水页面于2026-11-28仍列全市第四级限水有效。市府11月27日更新称新管线已接入但尚未投入运行，原管回填预计约5天，随后还需水质检测及系统检查；若按计划推进，可能于下周稍晚解除限制。",
-      "verifiedAt": "2026-11-28",
-      "category": "生活提醒",
-      "categoryClass": "official",
-      "title": "新水管已接上，卡城限水还没解除：原管回填后还要测水质",
-      "summary": "市府11月28日页面仍显示全市第四级限水有效。11月27日更新说新管线已接入但要到12月稍晚才投入运行；原管预计回填约5天，之后还要做水质检测和系统检查。若进度顺利，限水可能下周稍晚解除。",
-      "deck": "新管接上不等于马上恢复户外用水；市府仍在回填和检查原管。",
-      "lede": "卡城第四级限水还没解除。市府说新管线虽然已经接入系统，但目前还不能运行；工作人员预计先给原有管线回填，随后再做水质检测和系统检查。是否解除限制，要等这些步骤完成后再看。",
-      "sections": [
-        {
-          "heading": "居民现在仍按第四级规则用水",
-          "paragraphs": [
-            "市府11月28日页面仍列全市第四级限水有效：一般户外用水暂停，居民也被要求减少室内用水。可食用作物仅可用装有弹簧回弹喷嘴的水管或手提容器浇灌；不要把例外扩大到草坪和观赏植物。"
-          ],
-          "links": [
-            {
-              "label": "市府当前第四级限水规则及例外",
-              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html"
-            }
-          ]
-        },
-        {
-          "heading": "新管接入后还要完成测试",
-          "paragraphs": [
-            "市府11月27日称，周四全市及周边用水4.84亿升，是连续第23天处于每日5亿升目标以内。新管线已接入供水系统，但预计要到12月稍晚才可运行。原管回填预计约5天、需约2200万升水；之后还要测水质、检查系统。市府说如果都按计划进行，可能下周稍晚解除限水。这里是市府的预期，不是已经解除的公告。"
-          ],
-          "links": [
-            {
-              "label": "市府11月27日供水工程更新",
-              "url": "https://newsroom.calgary.ca/water-use-stays-in-green-zone-as-crews-prepare-to-begin-refilling-original-feeder-main/"
-            }
-          ]
-        }
-      ],
-      "takeaway": "截至11月28日，第四级限水仍有效。新管尚未投入运行；原管回填后还需水质和系统检查，市府预期下周稍晚可能解除，但尚未确认。",
-      "sourceType": "市府公告",
-      "source": "The City of Calgary",
-      "author": "City of Calgary",
-      "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html",
-      "imageAttempt": {
-        "status": "text-source-card",
-        "checkedAt": "2026-11-26",
-        "reason": "市府规则页为文字和数据页面；不使用通用标志或宣传图，保留纯文字来源卡片。"
-      },
-      "sourceEmbed": {
-        "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html",
-        "title": "Stage 4 water restrictions in effect",
-        "publisher": "The City of Calgary",
-        "thumbnail": null,
-        "thumbnailAlt": null
-      }
-    },
-    {
       "id": "yyc-domestic-screening-expansion-20261104",
       "date": "2026-11-04",
       "dateLabel": "目标日期补档（2026-11-04）· 实际核对日期 2026-11-09",
@@ -4870,9 +4988,9 @@
     {
       "id": "green-cart-winter-schedule-20261101",
       "date": "2026-11-01",
-      "dateLabel": "11月1日整理 · 11月28日复核",
+      "dateLabel": "11月1日整理 · 12月1日复核",
       "sourceDate": "卡城市府Green Cart当前页面于2026-11-28仍说明单户住宅11月至次年3月每两周收集一次。",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-01",
       "category": "生活提醒",
       "categoryClass": "official",
       "title": "Green Cart 冬季转为每两周收集：具体日期按地址查询",
@@ -5032,13 +5150,13 @@
     {
       "id": "november-photo-radar-20261031",
       "date": "2026-10-31",
-      "dateLabel": "10月31日整理 · 11月28日复核",
+      "dateLabel": "10月31日整理 · 11月安排已过",
       "sourceDate": "卡城市府于2026-11-28复核的11月测速执法页面仍列出本月重点社区，并称施工区有工人时也会部署测速车辆。",
       "verifiedAt": "2026-11-28",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "11月测速执法重点社区已公布：施工区有工人时也会加强巡查",
-      "summary": "市府公布11月 photo radar 重点社区，包括 Altadore、Auburn Bay、Glenbrook、Varsity 等；这不是唯一执法地点清单。",
+      "title": "档案｜卡城2026年11月测速执法重点社区",
+      "summary": "这份重点社区清单适用于2026年11月，当前月份已过。它不是完整执法地点清单，也不代表其他道路不会测速。",
       "deck": "开车时照路况和限速行驶，尤其经过施工区域；重点社区不代表其他道路没有执法。",
       "lede": "补档说明：这条内容于2026年11月9日回查后补入10月31日日期组；市府10月31日公布的是11月重点执法安排。",
       "sections": [
@@ -5340,13 +5458,13 @@
     {
       "id": "parkdale-water-repairs-20261029",
       "date": "2026-10-29",
-      "dateLabel": "10月29日整理 · 11月28日复核",
-      "sourceDate": "市府11月25日称Parkdale五处铺管完成、正在回填和修复路面；Calgary Transit 官方列表于2026-11-28仍列路线1、9、90、104改站至2026-12-02 22:00 Alberta Time。",
-      "verifiedAt": "2026-11-28",
+      "dateLabel": "10月29日整理 · 12月1日复核",
+      "sourceDate": "市府11月30日称Parkdale路面与路缘修复继续，若进度顺利本周移除当前车道封闭，之后约一周在9:00–15:00安排临时单车道封闭；Calgary Transit当前列表仍列路线1、9、90、104改站至2026-12-02 22:00 Alberta Time。",
+      "verifiedAt": "2026-12-01",
       "category": "生活提醒",
       "categoryClass": "official",
       "title": "Parkdale 五处铺管已完成、路面仍在修复：4条公交改站至12月2日",
-      "summary": "市府11月25日称 Parkdale 五处铺管已完成，回填和路面修复继续；Calgary Transit 当前页面仍列路线1、9、90、104调整至12月2日22:00，受影响站点有临时替代位置。道路按现场标志通行。",
+      "summary": "市府11月30日称Parkdale当前车道封闭预计本周移除，之后约一周仍可能在9:00–15:00出现临时单车道封闭；Transit列表仍列路线1、9、90、104的临时站点调整至12月2日22:00。公交乘客按实时线路与现场标志确认上车位置。",
       "deck": "铺管结束不等于道路和步道都开放；市府预计下周末前恢复正常车流，公交记录仍列至12月2日晚。",
       "lede": "Parkdale 的五处铺管已经完成，但回填、修路和出行绕行还在继续。市府11月25日预计 Parkdale Boulevard 下周末前恢复常规车流；Calgary Transit 当前页面仍列四条公交路线调整到12月2日晚上。",
       "sections": [
