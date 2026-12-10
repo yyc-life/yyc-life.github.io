@@ -1,68 +1,1027 @@
 {
-  "updatedAt": "2026-12-01",
-  "updatedLabel": "2026年12月1日 · 今日4篇（资讯2、吃喝玩乐2） + 1条持续追踪 · 11月27日补档仍缺2篇",
-  "editionNote": "本次：2026-12-01 今日4张独立卡片（资讯2、吃喝玩乐2）；海底捞继续使用同一条首页Tracker，不计入每日卡片。中文线索：52卡尔加里查看到限水延长线索；Life Calgary访问超时；calgary.cn跳转到无可读内容的第三方页；卡城华人网/KaCheng可见页面含较早或不适用信息；唐人街日历仅列社区协会年会，中华文化中心未列近期合格活动，华人耆英会近期内容以常规服务为主；canadawelife、fanta7kaerjiali未在微信内查看，不声称看过最新动态。英文及一手来源：市府11月30日限水公告与当前限水页、YYC机场12月旅客提醒、Ticketmaster Emo Orchestra售票页、Spruce Meadows圣诞市集FAQ；并复核Calgary Transit当前施工/电梯信息、市府冬季垃圾安排、加拿大ORB Funkee召回、ZooLights及Lions灯光节主办方页面。活动筛选：采用12月3日Emo Orchestra现场和12月4–6日Spruce Meadows圣诞市集；Contemporary Calgary 12月3日展览开幕受众匹配不确定，暂不自动发布，留待编辑review；已售罄演出、过期活动及普通营业排除。旧提醒：第四级限水仍有效，市府预计下周解除但尚未解除；Parkdale、Bowness、Canyon Meadows信息按Transit当前页面保留；Edgemont市府称供水管预计11月30日恢复，Transit列表已无对应项目，但不据此断言现场站点已全部恢复；Green Cart冬季频率、ORB召回仍适用；11月儿童座椅检查及测速月度安排归档；已过期活动（含11月18日街舞节、11月20–22日纪录片影展、11月21–22日TELUS Spark周末活动、11月25日Grinch放映、11月26–28日夜市/巡游/音乐场及11月市集场次）均改为历史档案；ZooLights和Lions灯光节仍在举办。海底捞Tracker：市府牌照数据列Licensed，品牌官方入口仍有Brentwood预约/排队链接；开门营业、营业时间、实时等位未获店方确认。历史缺口：11月27日仅1篇（资讯1、吃喝玩乐0），仍缺2篇；9-1-1英雄奖搜索结果误指向2025官方旧文，不能作为2026内容，Habstrakt/Nostalgix已在11月24日存档，避免重复。配图：YYC机场与Emo Orchestra卡使用对应活动/新闻图片；市府限水及Spruce Meadows使用纯文字来源卡。",
+  "updatedAt": "2026-12-10",
+  "updatedLabel": "2026年12月10日 · 今日4篇（资讯2、吃喝玩乐2） + 1条常驻Tracker",
+  "editionNote": "本次日期组：2026-12-07新增4张独立文章卡片，资讯2、吃喝玩乐2；另有1篇海底捞常驻Tracker，首页以单行窄卡显示，不计入每日卡片数，并继续在同一文章追加核对记录。中文入口：查阅KaCheng卡城新闻页、52卡尔加里首页、唐人街活动日历、卡城中华文化中心活动页及CCECA活动页；其中能读到的相关内容不是当前适合35岁以下中文读者的近期特别活动，普通市集、固定课程、老人日常活动及旧列表未采用。Life Calgary本轮打不开；calgary.cn重定向到无关页面；卡尔加里微生活搜索结果未找到近期可核验新闻；canadawelife与fanta7kaerjiali未在微信内查看，不能声称读过近期推送。中文线索：KaCheng关于ENMAX默认电价的近期资讯；其余故事均直接回到官方来源核对。英文/一手来源：阿省Utilities Consumer Advocate/Alberta Utilities Commission的Rate of Last Resort费率表；卡城市府11月26日电动滑板车节日购买安全提醒；Calgary Flames官方主题赛程、Ticketmaster官方场次页；Calgary Transit的CPKC Holiday Train卡城站活动页及CPKC巡演页。搜索到的Christmas市场和商家摊位活动未选，因不符合本轮年龄/体验定位或缺少明确的特别公共价值；跨文化活动如受众交集不明确不自动发布，留待用户review。图片仅采用Flames官方赛程图和Calgary Transit活动页的CPKC列车现场图；两项资讯没有直接相关图片，使用纯文字来源卡。海底捞：卡城市府营业执照API于12月7日仍列Licensed（首次签发11月2日），只证明许可记录；Prospect Human Services页面仍列12月8日14:00–17:00 Northland Village店址招聘会，这是合作机构活动，不是店方开业公告；Haidilao Canada Linktree仍列Brentwood预约/排队入口但无可确认营业状态。开业日、是否营业、营业时间、价格、菜单和实时排队均未确认。常驻Tracker ID仍为haidilao-northland-20261028，首页单行显示“海底捞Northland店：明天招聘会，开业未确认”，没有另发每日海底捞卡。旧提醒：市府12月6日限水页仍列Stage 4有效，预计本周解除但尚未正式解除；Parkdale工程页列车道与步道绕行到12月，市府12月4日说9:00–15:00单车道预计再一周；Canyon Meadows电梯官方页列停运至12月19日并有接驳；Edgemont北行站#6250临时移站及7线通知由GTFS延至12月8日23:59；Bowness市府称间歇封路预计再两周，但Transit旧53路通知不在12月7日现行清单，卡片已改为区分道路与公交状态；Green Cart冬季单户住宅每两周收集仍有效。12月6日《冰雪奇缘》及Hitmen Teddy Bear Toss已结束，从首页数据删除。历史日期组仍有缺口：11月27日1篇，11月29、11月30、12月2、12月4没有文章组，12月5日仅2篇；本轮没有把过期活动倒写成预告，也未填未经充分复核的历史占位卡，下次从最早缺口继续。",
   "articles": [
     {
-      "id": "bearspaw-water-restrictions-delay-20261201",
-      "date": "2026-12-01",
-      "dateLabel": "12月1日 · 本地资讯",
-      "sourceDate": "市府新闻稿于2026-11-30发布；市府限水页于2026-12-01核对，更新至11月30日用水数据。",
-      "verifiedAt": "2026-12-01",
+      "id": "bridgeland-apartment-fire-24-units-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 社区火情",
+      "sourceDate": "Calgary Fire Department于2026-12-09 18:12发布Bridgeland-Riverside公寓火情通报；卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
       "category": "本地资讯",
       "categoryClass": "official",
-      "title": "卡城限水预计延到下周：焊接安全检查暂停回填，第四级仍有效",
-      "summary": "市府11月30日说，原供水管线回填因阀门附近仍需焊接、注水可能影响工人安全而暂停，预计第四级限水要到下周才能解除。新管线仍按计划在12月投入运行；截至12月1日，市府页面仍列全市第四级限水有效。",
-      "deck": "新管已经接入系统，但还没投入运行；居民目前仍不能户外用水。",
-      "lede": "卡城的第四级限水还没解除，市府现在预计要等到下周。原供水管回填时发现阀门附近还有焊接工作，市府暂停注水，先处理工人安全风险。",
+      "title": "Bridgeland公寓火情致24户暂时离家：一人送医，起火原因仍在调查",
+      "summary": "12月9日，消防在Bridgeland-Riverside一栋公寓二楼发现明火和浓烟。全楼住户均已撤出，一人送医，24户暂时无法回家；调查仍在进行。",
+      "deck": "一场公寓火情让24户住户暂时离家，消防仍在查起火原因。",
+      "lede": "Bridgeland-Riverside一栋公寓12月9日下午发生火情，消防确认楼内住户已全部撤出，一人由急救人员送医。24户住户暂时无法回家；对附近居民来说，眼下更实际的是留意后续安置和调查消息。",
       "sections": [
         {
-          "heading": "为什么进度又往后推",
+          "heading": "消防确认楼内人员已撤出",
           "paragraphs": [
-            "市府11月30日说，工作人员周末开始给原供水管线回填，安全评估发现阀门附近尚有焊接工作；如果管内注水时阀门出现问题，可能影响工人安全，因此暂停回填，待焊接完成后再继续。市府说新管线仍按计划在12月投入运行。"
-          ]
-        },
-        {
-          "heading": "现在仍按第四级规则用水",
-          "paragraphs": [
-            "截至12月1日，市府限水页仍写明全市第四级限制有效：户外用水暂停，并请居民继续减少室内用水。市府称预计下周解除，但这是当前预测，不是已解除通知。要安排洗车、浇水等户外用水，先等市府正式更新。"
+            "卡尔加里消防局通报，12月9日下午约1:55，消防员赶到2 Avenue NE 600号段的一栋三层多户住宅。二楼一户有明火和大量浓烟，消防员搜索所有单元后确认住户已撤出；一名来自起火单元的伤者由EHS Alberta急救人员送医。",
+            "北行Edmonton Trail在初期处置时一度封闭，消防局发布通报时已重新开放。起火原因仍由调查人员调查。"
           ],
           "links": [
             {
-              "label": "市府当前限水规则",
-              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html"
+              "label": "卡尔加里消防局火情通报",
+              "url": "https://newsroom.calgary.ca/calgary-fire-responds-to-bridgeland-riverside-apartment-fire/"
             }
           ]
         },
         {
-          "heading": "工程周边也有施工",
+          "heading": "24户暂时无法回家",
           "paragraphs": [
-            "市府另称Parkdale、Bowness一带本周会进行新管冲洗，可能有轻微交通影响；出门前留意现场标志与市府工程更新。"
+            "消防局说，楼内24户住户暂时流离失所，其中一个家庭由红十字会协助。通报没有给出住户何时能返回，也未公布起火原因；后续安排以消防局、物业和相关机构更新为准。",
+            "消防局提醒，若火势或浓烟挡住逃生路线，应尽可能关闭自己与火场之间的门并拨打911，告诉接线员自己仍在屋内，等待消防救援。"
+          ]
+        }
+      ],
+      "takeaway": "火情发生于12月9日；全楼住户已撤出，一人送医，24户暂时无法回家。起火原因仍在调查。",
+      "sourceType": "消防部门社区火情通报",
+      "source": "Calgary Fire Department",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://newsroom.calgary.ca/calgary-fire-responds-to-bridgeland-riverside-apartment-fire/",
+      "sourceEmbed": {
+        "url": "https://newsroom.calgary.ca/calgary-fire-responds-to-bridgeland-riverside-apartment-fire/",
+        "title": "Calgary Fire Responds to Bridgeland-Riverside Apartment Fire",
+        "publisher": "Calgary Fire Department",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "官方通报页未提供与本次火情直接相关的可用预览图；页面图片为通用机构标识，因此使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "calgary-budget-deadline-vote-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 市政预算表决",
+      "sourceDate": "Calgary Citizen于2026-12-10报道预算表决期限和截至12月9日晚的议会决定；Global News于2026-12-09报道住房购地基金与文体设施资金变动；卡城市府Ward 8预算工具包显示表决阶段自12月4日起持续进行。卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城预算今夜到期：地税增幅暂为12.97%，议会还要继续表决",
+      "summary": "市议会必须在12月10日午夜前通过2027–2030预算。12月9日休会时，提案地税增幅为12.97%；1.8亿加元文体设施增资和削去最后1,000万加元住房购地基金均已通过修正案，但整份预算尚未最终表决。",
+      "deck": "目前看到的是表决中的方案；今晚议会还得决定整份四年预算。",
+      "lede": "卡城市议会的2027–2030预算表决期限是12月10日午夜。12月9日休会时，2027年地税增幅提案已从15%降到12.97%，但整份预算仍有修正案要表决；目前通过的项目调整，也不等于最终预算已经生效。",
+      "sections": [
+        {
+          "heading": "地税数字还不是最终账单",
+          "paragraphs": [
+            "Calgary Citizen在12月10日报道，议会周三晚休会时，2027年地税增幅提案为12.97%，预算表决须在周四午夜前完成。市府原先的15%方案按典型独立屋估算，市政地税每月约增加37元；最终比例与家庭账单仍要等整份预算表决。",
+            "市府Ward 8预算工具包显示，议会在12月4日起进入逐项修正与表决阶段；市府也说明，最终预算通过后才进入后续发布与收费安排。"
           ],
           "links": [
             {
-              "label": "市府11月30日供水工程更新",
-              "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/"
+              "label": "Calgary Citizen：预算期限及12月9日表决进度（12月10日）",
+              "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands"
+            },
+            {
+              "label": "卡城市府Ward 8预算表决进度",
+              "url": "https://www.calgary.ca/council/ward-8/articles/2027-2030-budget.html"
+            }
+          ]
+        },
+        {
+          "heading": "休会前已通过的几项调整",
+          "paragraphs": [
+            "Global News报道，议会以8比7通过取消住房办公室剩余的1,000万加元购地资金；另以9比6通过为四个文体设施项目增加合计1.8亿加元。两项都是预算修正，不是整份预算的最终结果。",
+            "修正案可能继续改变预算项目和税收数字。市府预算页面与议会最终表决记录会是确认结果的入口。"
+          ],
+          "links": [
+            {
+              "label": "Global News：住房购地基金与文体设施预算修正（12月9日）",
+              "url": "https://globalnews.ca/news/12185683/calgary-council-cuts-affordable-housing-program-boosts-recreation-funding-in-budget-debate/"
+            },
+            {
+              "label": "卡城市府2027–2030预算总览",
+              "url": "https://www.calgary.ca/our-finances/2027-budget.html"
             }
           ]
         }
       ],
-      "takeaway": "12月1日市府仍列第四级限水有效。回填暂停是为了完成阀门附近焊接并保障工人安全；限制预计下周解除，但尚未正式解除。",
-      "sourceType": "市府供水工程及公共服务更新",
-      "source": "The City of Calgary",
+      "takeaway": "截至12月9日晚，预算方案中的2027年地税增幅为12.97%；整份2027–2030预算须在12月10日午夜前完成表决，最终结果尚未确认。",
+      "sourceType": "市政预算表决进度",
+      "source": "Calgary Citizen；Global News；The City of Calgary",
       "author": "卡村 KACUN · AI 资讯整理",
-      "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
+      "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands",
       "sourceEmbed": {
-        "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
-        "title": "Calgary water restrictions expected to remain in place until next week",
+        "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands",
+        "title": "Calgary council has until midnight to pass the budget. Here’s where it stands",
+        "publisher": "Calgary Citizen",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "Calgary Citizen原文预览图是通用冬日市景图，与预算表决无直接关系；使用纯文字来源卡，并在正文列出原始新闻与市府预算页。"
+      }
+    },
+    {
+      "id": "cruel-intentions-cinematheque-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 今晚电影",
+      "sourceDate": "Calgary Cinematheque主办页面列出放映日期为2026-12-10 19:00、片长97分钟及英语；卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "今晚7点，Globe Cinema放《Cruel Intentions》：97分钟英语版",
+      "summary": "Calgary Cinematheque的The Naughty List专题今晚放映1999年电影《Cruel Intentions》，地点在Globe Cinema，片长97分钟，语言为英语。主办方页面未列年龄分级；票价和余票请打开官方购票页确认。",
+      "deck": "一场有明确场次的90年代电影放映，适合想在影院重看经典青春片的人。",
+      "lede": "今晚想看一部90年代青春电影，Calgary Cinematheque在The Globe Cinema安排了《Cruel Intentions》专题放映。场次是12月10日晚上7点，片长97分钟，页面标注英语；出门前先确认官方售票页的票价和余票。",
+      "sections": [
+        {
+          "heading": "场次信息",
+          "paragraphs": [
+            "时间：12月10日（周四）19:00；地点：The Globe Cinema，617 8th Ave SW；片长97分钟；语言：英语。场次属于Calgary Cinematheque专题系列The Naughty List。主办页面没有标出年龄分级。"
+          ],
+          "links": [
+            {
+              "label": "Calgary Cinematheque官方放映与购票页面",
+              "url": "https://www.calgarycinema.org/events/CruelIntentions1999"
+            },
+            {
+              "label": "Calgary Cinematheque放映场馆地址",
+              "url": "https://www.calgarycinema.org/venue"
+            }
+          ]
+        },
+        {
+          "heading": "票价和余票以购票页为准",
+          "paragraphs": [
+            "活动页显示可以进入购票流程，但公开活动信息未直接列出本场票价或实时余票；交易可能另收手续费。页面另提到会员购买常规票可减2元。现场语言为英语，故事涉及成人关系主题。"
+          ]
+        }
+      ],
+      "takeaway": "今晚19:00，Globe Cinema放映《Cruel Intentions》（97分钟，英语）；年龄分级、票价及余票请以主办方购票页为准。",
+      "sourceType": "电影专题场次",
+      "source": "Calgary Cinematheque",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.calgarycinema.org/events/CruelIntentions1999",
+      "sourceEmbed": {
+        "url": "https://www.calgarycinema.org/events/CruelIntentions1999",
+        "title": "Cruel Intentions (1999)",
+        "publisher": "Calgary Cinematheque",
+        "thumbnail": "https://image.tmdb.org/t/p/original/76cCsRtQ5MJBAqoigojXsLXLJwh.jpg",
+        "thumbnailAlt": "1999年电影《Cruel Intentions》海报预览图"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "主办方活动页关联的电影海报作为直接预览图；卡片链接回主办方场次和购票信息。"
+      }
+    },
+    {
+      "id": "spruce-meadows-enchanted-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 周末灯光活动",
+      "sourceDate": "Spruce Meadows主办方页面列出2026-12-12至12-23、每日17:00–21:00；卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "Spruce Meadows灯光节周六开场：户外灯道之外，还有室内滚轴场",
+      "summary": "Enchanted Festival将于12月12日至23日每晚5–9点开放，含户外灯道、室内圣诞村和滚轴场；活动适合全年龄。12月12日场次页面仍有购票入口，具体票价和余票以官方售票页为准。",
+      "deck": "想安排周末夜间出门，可以先看这场有灯光步道和室内活动的限时节庆。",
+      "lede": "从本周六起，Spruce Meadows的Enchanted Festival连续12晚开放。除了户外灯光步道，场内还有室内圣诞村和包含在门票内的滚轴场；主办方列出的时间是每晚5点到9点，停车免费。",
+      "sections": [
+        {
+          "heading": "日期、时间和地点",
+          "paragraphs": [
+            "活动日期为12月12日至23日，每晚17:00–21:00；地点为Spruce Meadows，18011 Spruce Meadows Way SW。主办方将活动标为全年龄，现场体验以灯光步道和视觉布置为主，没有看到中文服务或讲解安排。"
+          ],
+          "links": [
+            {
+              "label": "Spruce Meadows主办方活动介绍及日程",
+              "url": "https://sprucemeadows.com/enchanted/"
+            },
+            {
+              "label": "官方购票入口（Showpass）",
+              "url": "https://sprucemeadows.com/enchanted/"
+            }
+          ]
+        },
+        {
+          "heading": "入场票包含哪些体验",
+          "paragraphs": [
+            "场内包含户外灯光步道、室内圣诞村及室内滚轴场，租用冰鞋免费；停车免费。12月12日的官方活动卡片仍显示购票入口，但主办方页面没有直接展示该场实时余票或票价，购票前请在官方入口确认。12月15日页面已标为售罄。",
+            "早鸟票页面写明销售到12月11日；一次购买4张或以上可再省20%。售票入口只认Spruce Meadows及其官方Showpass链接；现场票闸只收信用卡或借记卡。"
+          ],
+          "links": [
+            {
+              "label": "Spruce Meadows官方票务说明",
+              "url": "https://sprucemeadows.com/enchanted/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "12月12–23日每晚17:00–21:00，Spruce Meadows举办全年龄灯光节；12月12日仍显示购票入口，票价和实时余票请以官方票务页为准。",
+      "sourceType": "限时节庆与夜间户外体验",
+      "source": "Spruce Meadows",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://sprucemeadows.com/enchanted/",
+      "sourceEmbed": {
+        "url": "https://sprucemeadows.com/enchanted/",
+        "title": "Enchanted Festival, powered by ATCO Energy",
+        "publisher": "Spruce Meadows",
+        "thumbnail": "https://sprucemeadows.com/data_assets/share_images/enchanted_social_share.png",
+        "thumbnailAlt": "Spruce Meadows Enchanted Festival灯光活动预览图"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "Spruce Meadows主办方活动页提供与本场活动直接相关的灯光节预览图；来源卡片链接回主办方票务说明。"
+      }
+    },
+    {
+      "id": "calgary-budget-council-votes-20261209",
+      "date": "2026-12-09",
+      "dateLabel": "12月9日 · 市政预算",
+      "sourceDate": "卡城市府于2026-11-10提交2027–2030预算草案；市府Ward 8预算工具包记录12月7日起议会逐项表决，CTV于12月8日称议会已推迟数亿元基础设施支出、税收增幅仍接近15%；卡村于2026-12-09核对。",
+      "verifiedAt": "2026-12-09",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城预算还在逐项投票：地税草案拟涨15%，最终数字未定",
+      "summary": "市府草案按典型住宅估算，2027年地税、水务和垃圾回收费合计每月多约53元；这是预算通过前的估算。议会已表决推迟部分基建支出，最终税额仍要等表决完成。",
+      "deck": "看预算数字时先分清草案和已通过的账单：15%目前仍是提案。",
+      "lede": "卡城市议会还在逐项审议2027年预算。市府草案估算，典型住宅的地税、水务和垃圾回收费合计每月约多53元；这不是已经生效的账单。CTV在12月8日的报道说，议会已推迟数亿元基建支出，但草案中的地税收入增幅仍接近15%。",
+      "sections": [
+        {
+          "heading": "这53元是估算，不是每户固定涨幅",
+          "paragraphs": [
+            "市府预算页以估值中位数约70.6万元的独立屋作示例：月均地税估算由229元升至266元，水务与垃圾回收费由140元升至156元，合计每月多53元。实际账单会受房屋评估值和最终预算影响。",
+            "提案要求2027年现有物业市政地税收入增加15%；这是收入增幅，不能直接理解为每户税额都按同一比例增加。预算尚在议会审议。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府2027预算与住宅估算",
+              "url": "https://www.calgary.ca/our-finances/2027-budget.html"
+            },
+            {
+              "label": "Ward 8预算表决进度",
+              "url": "https://www.calgary.ca/council/ward-8/articles/2027-2030-budget.html"
+            }
+          ]
+        },
+        {
+          "heading": "议会还在改哪些项目",
+          "paragraphs": [
+            "CTV于12月8日报道，议会投票推迟了数亿元基础设施支出，但当时草案中的地税收入增幅仍接近15%。后续表决可能继续改变预算项目；要判断最终影响，等市府公布议会通过后的预算版本。"
+          ],
+          "links": [
+            {
+              "label": "CTV 12月8日预算审议报道",
+              "url": "https://www.youtube.com/watch?v=o_tl-5HLUI8"
+            }
+          ]
+        }
+      ],
+      "takeaway": "预算草案仍在表决：典型住宅市府三项月费估算多53元，地税收入提案涨15%；都不是最终数字。",
+      "sourceType": "市政预算审议",
+      "source": "The City of Calgary；CTV News",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.calgary.ca/our-finances/2027-budget.html",
+      "sourceEmbed": {
+        "url": "https://www.calgary.ca/our-finances/2027-budget.html",
+        "title": "2027 Budget",
         "publisher": "The City of Calgary",
         "thumbnail": null,
         "thumbnailAlt": null
       },
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-12-01",
-        "reason": "市府公告为文字与工程进度信息；未确认与本次停工进度直接对应的新闻配图，使用纯文字来源卡。"
+        "checkedAt": "2026-12-09",
+        "reason": "市府预算页没有找到可确认直接对应议会当前表决状态的新闻预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "calgary-secondary-suite-amnesty-deadline-20261209",
+      "date": "2026-12-09",
+      "dateLabel": "12月9日 · 地下套房办理指南",
+      "sourceDate": "卡城市府现行二级套房宽限计划页面于2026-12-09核对，列明费用减免至2026-12-31，2027-01-01起恢复费用及图纸要求。",
+      "verifiedAt": "2026-12-09",
+      "category": "住房资讯",
+      "categoryClass": "official",
+      "title": "卡城地下套房宽限期年底结束：还没登记的先查许可和图纸",
+      "summary": "如果你有未登记的地下套房，市府宽限计划在12月31日结束；明年申请将恢复部分费用及现场图、平面图、立面图要求。并非交表就自动合法，先按房屋情况核对许可与检查步骤。",
+      "deck": "这是一份给房主的办理提醒，不是“年底前随便登记就能过”。",
+      "lede": "家里有地下套房、还没办好许可或登记的话，年底前值得先把材料和要求查清。卡城市府的宽限计划到12月31日；从2027年1月1日起，申请会恢复部分费用和图纸要求。是否适用宽限条件、需要哪类许可，要按房屋情况逐项确认。",
+      "sections": [
+        {
+          "heading": "先确认这套房属于哪种申请",
+          "paragraphs": [
+            "到市府二级套房页面核对地址、建成年份和目前许可状态，再确认要补的是建筑许可、发展许可还是登记。已有套房不代表自动合法；有厨房、卫生间或独立出入口的空间可能涉及建筑安全许可。",
+            "如果房屋在2018年3月12日之前建成，市府还列有对应的既有套房最低生命安全要求，不能只看登记费用。"
+          ],
+          "links": [
+            {
+              "label": "市府既有二级套房合法化与登记说明",
+              "url": "https://www.calgary.ca/development/home-building/existing-secondary-suite.html"
+            },
+            {
+              "label": "市府套房许可成本和办理时间",
+              "url": "https://www.calgary.ca/development/home-building/suites-permit-costs-timelines.html"
+            }
+          ]
+        },
+        {
+          "heading": "宽限期前把申请材料对一遍",
+          "paragraphs": [
+            "市府说明，2027年1月1日起，申请将恢复部分建筑许可费、发展许可费和登记费，并要求现场图、楼层平面图及立面图。现有套房获宽限的具体要求因个案而异；提交前用市府清单核材料，复杂情况可联系Planning Services Centre。",
+            "市府页面说登记费减免截至12月31日。临近截止日期时办理时间可能变动，先查看实时申请页面，别把“赶在年底提交”当作必然获批。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府二级套房宽限计划总览",
+              "url": "https://www.calgary.ca/development/home-building/secondary-suites.html"
+            }
+          ]
+        }
+      ],
+      "takeaway": "套房宽限计划到12月31日；2027年申请恢复部分费用和图纸要求。先查地址对应的许可与安全条件，登记不等于自动合法。",
+      "sourceType": "生活指南：现有二级套房宽限计划",
+      "source": "The City of Calgary",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.calgary.ca/development/home-building/secondary-suites.html",
+      "sourceEmbed": {
+        "url": "https://www.calgary.ca/development/home-building/secondary-suites.html",
+        "title": "Secondary suites and backyard suites",
+        "publisher": "The City of Calgary",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-09",
+        "reason": "市府办理页面没有可确认直接对应材料核对步骤的预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "market-collective-holiday-dec11-20261209",
+      "date": "2026-12-09",
+      "dateLabel": "12月9日 · 周末创意市集",
+      "sourceDate": "Market Collective主办方活动页列出12月11日至13日场次及时间、地址、票价；卡村于2026-12-09核对。",
+      "verifiedAt": "2026-12-09",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "周五到周日，BMO Centre有一场三天的本地创意市集",
+      "summary": "Market Collective节日场12月11日至13日在BMO Centre Hall D举行：周五16:00–21:00，周末10:00–17:00；周末通票10加元，12岁及以下免费。活动语言和实时入场情况未说明。",
+      "deck": "想逛本地设计与手作摊位，先看清它不是晚场：周五开得晚，周末下午5点收。",
+      "lede": "这个周末想逛点本地设计和手作，可以留意BMO Centre的Market Collective节日场。周五下午4点开，周六、周日是白天场；主办方列周末票10加元，12岁及以下免费。页面没有说明中文服务或实时入场情况。",
+      "sections": [
+        {
+          "heading": "时间和地点",
+          "paragraphs": [
+            "活动在BMO Centre Hall D，地址20 Roundup Way SE。12月11日（周五）16:00–21:00；12月12、13日（周六、周日）10:00–17:00。周五不是全天场，周末也在下午5点结束。"
+          ],
+          "links": [
+            {
+              "label": "Market Collective主办方活动页、票务与完整时段",
+              "url": "https://marketcollective.ca/events/mc-holiday-series-december-11-13-2026/"
+            }
+          ]
+        },
+        {
+          "heading": "门票和现场信息",
+          "paragraphs": [
+            "主办方列周末票10加元，可在门口购买；12岁及以下免费。页面没有列明活动讲解语言或中文服务，实时入场情况也未提供，出发前可再看主办方更新。现场有创作者摊位，本文不替摊位作购买推荐。"
+          ]
+        }
+      ],
+      "takeaway": "12月11–13日，BMO Centre Hall D有Market Collective节日市集；周五16–21点、周末10–17点，周末票10加元，12岁及以下免费。语言与实时入场未确认。",
+      "sourceType": "限时本地创意市集",
+      "source": "Market Collective",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://marketcollective.ca/events/mc-holiday-series-december-11-13-2026/",
+      "sourceEmbed": {
+        "url": "https://marketcollective.ca/events/mc-holiday-series-december-11-13-2026/",
+        "title": "MC Holiday Series | December 11-13, 2026",
+        "publisher": "Market Collective",
+        "thumbnail": "https://marketcollective.ca/assets/Uploads/_resampled/CroppedFocusedImageWzg1MCw0ODAsIngiLDFd/WebBanner-2000x1125-01-5.jpg",
+        "thumbnailAlt": "Market Collective Holiday Series官方活动横幅"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-09",
+        "reason": "主办方活动页提供与本场活动直接相关的横幅，来源卡链接回活动与入场说明。"
+      }
+    },
+    {
+      "id": "sled-island-rock-lotto-20261212-20261209",
+      "date": "2026-12-09",
+      "dateLabel": "12月9日 · 周末现场音乐",
+      "sourceDate": "Sled Island主办方及Showpass官方票务页列出演出日期、地点与时间；卡村于2026-12-09核对。",
+      "verifiedAt": "2026-12-09",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "25位卡城乐手临时组队：Rock Lotto周六只演这一晚",
+      "summary": "12月12日周六，Sled Island Rock Lotto在Festival Hall演出。25位本地乐手抽签组成一次性乐队，十小时内写新歌；Showpass列19:30开场，年龄不限。活动语言未标明，票务页可打开，实时余票未确认。",
+      "deck": "不是常规拼盘：阵容临时组合，曲目也在活动当天前现写。",
+      "lede": "周六晚想听现场摇滚，Sled Island的Rock Lotto有点不一样：25位卡城乐手临时抽签组队，十小时内写出新歌，当晚只演一次。演出在Festival Hall，官方票务页列19:30开场；页面没有注明语言，余票数量也无法确认。",
+      "sections": [
+        {
+          "heading": "一晚临时组队，现场演新写的歌",
+          "paragraphs": [
+            "Sled Island主办方说，25位来自不同音乐背景的乐手会组成一次性乐队，在不到十小时内创作并演出新作品；本届还与National accessArts Centre合作。它是限时的一晚活动，不是常设演出。"
+          ],
+          "links": [
+            {
+              "label": "Sled Island主办方公告",
+              "url": "https://www.sledisland.com/"
+            },
+            {
+              "label": "Showpass时间、场馆和门票信息",
+              "url": "https://www.showpass.com/rocklotto2026/"
+            }
+          ]
+        },
+        {
+          "heading": "出门前看时间和入场信息",
+          "paragraphs": [
+            "Showpass列演出19:30–21:30、18:30开门，票务页当前显示$16.83加元；主办方信息另列预售15元、现场20元。两页价格显示不同，结账金额以Showpass当时的购票页面为准。活动页面未标明年龄限制或演出语言；票务链接可打开，但实时余票未确认。"
+          ],
+          "links": [
+            {
+              "label": "Showpass官方票务页",
+              "url": "https://www.showpass.com/rocklotto2026/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "12月12日18:30开门、19:30开演，Festival Hall；25位本地乐手临时组队演新歌。年龄限制和活动语言未标明，票务实时库存未确认。",
+      "sourceType": "限时本地音乐活动",
+      "source": "Sled Island / Showpass",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.showpass.com/rocklotto2026/",
+      "sourceEmbed": {
+        "url": "https://www.sledisland.com/",
+        "title": "Sled Island Rock Lotto 2026",
+        "publisher": "Sled Island",
+        "thumbnail": "https://www.sledisland.com/content/image/261116-111817/SL_RockLotto2026_Poster_V2-01-variants/image-5906-home_page/SL_RockLotto2026_Poster_V2-01.png",
+        "thumbnailAlt": "Sled Island Rock Lotto 2026官方海报"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-09",
+        "reason": "Sled Island主办方首页公布本场Rock Lotto专属海报，来源卡链接主办方，正文另列官方票务页。"
+      }
+    },
+    {
+      "id": "calgary-water-stage4-update-20261208",
+      "date": "2026-12-08",
+      "dateLabel": "12月8日 · 供水进度 · 12月9日复核",
+      "sourceDate": "卡城市府于2026-12-07发布复水进度；限水状态页于2026-12-09仍列Stage 4有效。",
+      "verifiedAt": "2026-12-09",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城限水还没解除：原管线已灌满，接下来等水质检测",
+      "summary": "截至12月9日，卡城第四级限水仍有效。市府最新公告说原管线已灌满，正在冲洗、循环并做水质检测；结果确认安全后才会逐步恢复，目标仍是本周稍后解除。",
+      "deck": "出门洗车或做户外清理先别急：市府给的是“预计”，还不是正式解除。",
+      "lede": "卡城的第四级限水截至12月9日仍没解除。市府说原Bearspaw供水管已灌满，正在冲洗、循环和检测水质；检测确认安全后才会逐步恢复。市府仍预计本周稍后解除，但在正式公告前，户外用水继续按禁令执行。",
+      "sections": [
+        {
+          "heading": "水管已灌满，但系统还没正式恢复",
+          "paragraphs": [
+            "市府12月7日说，原Bearspaw South Feeder Main最后一段已完成回灌，之后要冲洗、循环管线里的水并采样检测。水质结果约需24小时；确认安全后，才会逐步开阀、启动泵站并观察系统稳定。",
+            "市府仍预计本周稍后恢复原管线并解除限制。12月9日查看限水状态页，Stage 4仍显示有效；正式解除时间取决于检测和恢复进度。"
+          ],
+          "links": [
+            {
+              "label": "市府12月7日最新工程进度",
+              "url": "https://newsroom.calgary.ca/water-restrictions-are-anticipated-to-be-lifted-later-this-week-december/"
+            },
+            {
+              "label": "当前第四级限水规则",
+              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html"
+            }
+          ]
+        },
+        {
+          "heading": "正式解除前，户外先按禁令走",
+          "paragraphs": [
+            "Stage 4期间全城禁止户外使用市政饮用水。不要按“预计本周解除”自行恢复洗车、浇灌或户外清洁；先看市府限水页面是否已经正式更新。"
+          ]
+        }
+      ],
+      "takeaway": "截至12月9日，Stage 4仍有效。原管线已灌满，正等水质检测与系统恢复；市府预计本周稍后解除，正式更新前仍禁止户外用水。",
+      "sourceType": "市府供水与公共服务更新",
+      "source": "The City of Calgary",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://newsroom.calgary.ca/water-restrictions-are-anticipated-to-be-lifted-later-this-week-december/",
+      "sourceEmbed": {
+        "url": "https://newsroom.calgary.ca/water-restrictions-are-anticipated-to-be-lifted-later-this-week-december/",
+        "title": "Water restrictions are anticipated to be lifted later this week",
+        "publisher": "The City of Calgary",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-09",
+        "reason": "市府公告与状态页面没有可确认、直接对应本次检测进度的预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "alberta-free-child-id-20261208",
+      "date": "2026-12-08",
+      "dateLabel": "12月8日 · 家庭办事",
+      "sourceDate": "阿省政府儿童身份证页面列明政策自2026-12-07起生效；卡村于2026-12-08核对。",
+      "verifiedAt": "2026-12-08",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "阿省给14岁以下孩子免费办ID卡：家长自选，不是必办",
+      "summary": "12月7日起，符合条件的孩子可免费申领省级ID卡。卡片可按资格带个人健康号码，照片和签名可选；现有纸质及手机Health Card仍可继续使用。",
+      "deck": "家里有未满14岁的孩子，多了一个免费身份证件选项；不想申请也不用额外操作。",
+      "lede": "阿省从12月7日起为14岁以下孩子提供免费省级ID卡。它是自愿办理的身份选项，不是每个家庭都必须换卡；纸质和手机Health Card仍可免费使用。",
+      "sections": [
+        {
+          "heading": "谁能申请，要带什么",
+          "paragraphs": [
+            "孩子须未满14岁，家长、配偶或伴侣需与孩子在同一个阿省医保账户（AHCIP）上。申请时要带家长有效证件、孩子符合医保资格的材料，以及孩子在加拿大合法居留资格文件；阿省出生证等具体文件以政府清单为准。",
+            "孩子照片和签名都是可选项；如果希望卡上带照片或签名，孩子要和家长一起到Registry办理。"
+          ],
+          "links": [
+            {
+              "label": "阿省儿童ID卡资格、材料与办理步骤",
+              "url": "https://www.alberta.ca/identification-cards-for-children-under-14"
+            },
+            {
+              "label": "查找附近Registry Agent",
+              "url": "https://www.alberta.ca/registry-agent-services"
+            }
+          ]
+        },
+        {
+          "heading": "不办也不会失去Health Card",
+          "paragraphs": [
+            "这张卡不是强制更换项目。符合条件的家庭可以选择申请；不申请也能继续使用免费的纸质或手机Health Card。若选择申领，纸质卡需要交回，或声明已遗失。"
+          ]
+        }
+      ],
+      "takeaway": "儿童ID卡从12月7日起免费、自愿办理。出发前按阿省清单备齐原件；照片和签名可选，纸质/手机Health Card仍是免费选项。",
+      "sourceType": "省级身份文件服务变化",
+      "source": "Government of Alberta",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.alberta.ca/identification-cards-for-children-under-14",
+      "sourceEmbed": {
+        "url": "https://www.alberta.ca/identification-cards-for-children-under-14",
+        "title": "Identification cards for children under 14",
+        "publisher": "Government of Alberta",
+        "thumbnail": "https://www.alberta.ca/system/files/styles/responsive_1040/private/sartr-child-id-with-photo-card.jpg?itok=aCPSS6QX",
+        "thumbnailAlt": "阿省儿童身份证样卡示意图"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-08",
+        "reason": "阿省政策页提供儿童ID卡实物样图，与文章主题直接对应，来源卡链接回官方办理说明。"
+      }
+    },
+    {
+      "id": "mobb-deep-commonwealth-20261208",
+      "date": "2026-12-08",
+      "dateLabel": "12月8日 · 周末嘻哈现场",
+      "sourceDate": "Commonwealth场馆页及Robbie G Presents/Eventbrite主办售票页列出演出时间为2026-12-12；卡村于2026-12-08核对。",
+      "verifiedAt": "2026-12-08",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "Mobb Deep周六来Commonwealth：18+，7点开唱",
+      "summary": "12月12日晚上7点，Havoc、Big Noyd和DJ L.E.S.将在731 10 Ave SW演出；主办方列普通预售票50加元、VIP 90加元，18岁以上入场。场馆列至21:45，主办方页面写到22:00。",
+      "deck": "这场是明确的一晚嘻哈演出，不是酒吧常规营业；先看清年龄和时间差。",
+      "lede": "周六想听现场嘻哈，Commonwealth有Mobb Deep演出。主办方写明Havoc、Big Noyd和DJ L.E.S.上台，晚上7点开演；活动限18岁以上，进场需带身份证。",
+      "sections": [
+        {
+          "heading": "演出安排",
+          "paragraphs": [
+            "日期是12月12日（周六），地点Commonwealth，731 10 Ave SW。Robbie G Presents的Eventbrite页面列7:00–10:00、18+，并写有6点开门；场馆自己的活动页则列19:00–21:45。出门前以主办方当天通知为准。",
+            "主办阵容为Havoc、Big Noyd和DJ L.E.S.，另有Robbie G及开场表演。"
+          ],
+          "links": [
+            {
+              "label": "Commonwealth场馆活动页",
+              "url": "https://www.commonwealthbar.ca/events/mobb-deep"
+            },
+            {
+              "label": "Robbie G Presents主办与售票页",
+              "url": "https://www.eventbrite.ca/e/mobb-deep-in-calgary-dec-12th-at-commonwealth-tickets-2002848534883?aff=ebdssbpointsofinterest"
+            }
+          ]
+        },
+        {
+          "heading": "票价与入场",
+          "paragraphs": [
+            "主办方页面列普通预售票50加元、现场票价可能更高；VIP Meet & Greet列90加元。Eventbrite显示活动正在售票，但实时库存和结账费用会变化，需在售票页确认。活动仅限18岁以上，需带身份证。"
+          ]
+        }
+      ],
+      "takeaway": "12月12日7点，Mobb Deep在Commonwealth演出；18+需带身份证。普通预售票50加元，场馆与主办方结束时间相差15分钟，临出门再核对。",
+      "sourceType": "现场嘻哈演出",
+      "source": "Robbie G Presents / Commonwealth",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.eventbrite.ca/e/mobb-deep-in-calgary-dec-12th-at-commonwealth-tickets-2002848534883?aff=ebdssbpointsofinterest",
+      "sourceEmbed": {
+        "url": "https://www.eventbrite.ca/e/mobb-deep-in-calgary-dec-12th-at-commonwealth-tickets-2002848534883?aff=ebdssbpointsofinterest",
+        "title": "Mobb Deep in Calgary Dec 12th at Commonwealth",
+        "publisher": "Robbie G Presents / Eventbrite",
+        "thumbnail": "https://www.eventbrite.ca/_next/image?q=75&url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1194946180%252F350413957777%252F1%252Foriginal.20261002-221219%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D6523c618829cb083367a0635d44d3c5f&w=1880",
+        "thumbnailAlt": "Mobb Deep Calgary 12月12日演出主办方海报"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-08",
+        "reason": "Eventbrite主办方售票页将此专属演出海报作为Hero image，来源卡链接回主办售票页。"
+      }
+    },
+    {
+      "id": "calgary-transit-fish-creek-winter-changes-20261206",
+      "date": "2026-12-06",
+      "dateLabel": "12月6日 · 公交出行",
+      "sourceDate": "Calgary Transit Fish Creek 变更页标注更新于2026-12-01；冬季服务变更总览未注明发布日期。卡村于2026-12-06核对。",
+      "verifiedAt": "2026-12-06",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "南卡多条公交线12月21日换网：11、14、37路将取消",
+      "summary": "Fish Creek 第一阶段公交改线将于12月21日生效，涉及 Deer Run、Parkland、Sundance、Chaparral、Millrise、Shawnee、Bridlewood、Evergreen 等社区。11路改由12、25、63、107、112路分担，14路改由31、112、507路接替，37路并入12路；完整网络预计2027年3月15日实施。",
+      "deck": "如果你住在南卡或常去 Fish Creek 一带，别只看“路线还在不在”：不少站点和走向也会变。",
+      "lede": "12月21日起，Fish Creek 周边公交进入第一阶段改线。11、14、37等路线将取消或重组，Evergreen、Parkland、Sundance、Bridlewood 等社区都可能需要换乘或改用新站点；先用出行日期设在12月21日之后的 Trip Planner 试算新路线。",
+      "sections": [
+        {
+          "heading": "先看哪几条变化",
+          "paragraphs": [
+            "Calgary Transit 的 Fish Creek 页面列明，第一阶段从12月21日开始，完整网络计划于2027年3月15日实施。受影响社区包括 Deer Run、Deer Ridge、Parkland、Sundance、Chaparral、Millrise、Shawnee、Bridlewood、Evergreen 等。",
+            "最直观的变化是：11路取消，由12、25、63、107、112路按不同路段接替；14路取消，由31、112、507路接替；37路取消并由12路提供服务。其他路线也有改道、站点和换乘变化。"
+          ],
+          "links": [
+            {
+              "label": "Fish Creek 区域逐条路线变化与新地图",
+              "url": "https://www.calgarytransit.com/plans---projects/long-term-strategic-plans/designing-our-network/transit-service-reviews/fish-creek.html"
+            },
+            {
+              "label": "Calgary Transit 冬季服务变更总览",
+              "url": "https://www.calgarytransit.com/news/winter-service-changes-2026.html"
+            }
+          ]
+        },
+        {
+          "heading": "出发前按新日期重新规划",
+          "paragraphs": [
+            "如果你的常用路线是11、14、37、44、78、83、126或194，或住在上述社区，建议在 Trip Planner 里把出行日期选为12月21日或之后，再核对路线、站点和时间。Transit 提醒，即使路线编号保留，走向也可能改变。",
+            "第二阶段计划于2027年3月15日实施，尚未到生效时间；目前先按12月21日第一阶段规划。"
+          ],
+          "links": [
+            {
+              "label": "Calgary Transit Trip Planner",
+              "url": "https://www.calgarytransit.com/content/transit/en/home/rider-information/plan-a-trip.html"
+            }
+          ]
+        }
+      ],
+      "takeaway": "12月21日第一阶段改线影响南卡多个社区；用新出行日期重新查 Trip Planner，特别核对路线11、14、37及站点变化。",
+      "sourceType": "公交服务变更",
+      "source": "Calgary Transit",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.calgarytransit.com/plans---projects/long-term-strategic-plans/designing-our-network/transit-service-reviews/fish-creek.html",
+      "sourceEmbed": {
+        "url": "https://www.calgarytransit.com/news/winter-service-changes-2026.html",
+        "title": "Winter Service Changes",
+        "publisher": "Calgary Transit",
+        "thumbnail": "https://www.calgarytransit.com/news/winter-service-changes-2026/_jcr_content/root/articleEnginemaincontentpar/responsivegrid/grid/column-0-r0/image.img.png/1796076943377/winter-2026-service-web-header--800x325-.png",
+        "thumbnailAlt": "Calgary Transit 冬季公交服务调整说明图"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-06",
+        "reason": "Calgary Transit 冬季服务变更官方页面直接提供对应服务主题图片，用作来源卡预览并链接官方页面。"
+      }
+    },
+    {
+      "id": "calgary-unemployment-november-2026-20261206",
+      "date": "2026-12-06",
+      "dateLabel": "12月6日 · 工作与就业",
+      "sourceDate": "Statistics Canada 于2026-12-04发布11月劳动力调查及CMA数据；卡村于2026-12-06核对。",
+      "verifiedAt": "2026-12-06",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城11月失业率升到6.9%：比10月高0.3个百分点",
+      "summary": "加拿大统计局最新表格显示，卡尔加里CMA经季节调整的三个月移动平均失业率从10月6.6%升到11月6.9%。该指标用于看地区趋势，不代表某个人求职成功率。",
+      "deck": "这是卡城劳动力市场的三个月平均数据，不是单月失业人数；看趋势时要把统计口径一起看。",
+      "lede": "加拿大统计局12月4日发布的最新数据里，卡尔加里都会区11月失业率为6.9%，比10月高0.3个百分点。它是经季节调整的三个月移动平均，能帮助求职者了解本地大环境，但不等于个人找工作的概率。",
+      "sections": [
+        {
+          "heading": "数字怎么读",
+          "paragraphs": [
+            "统计局的都会区表格把卡尔加里的失业率列为10月6.6%、11月6.9%，月度增加0.3个百分点。该表采用三个月移动平均并经季节调整，不是11月某一天的即时数字。",
+            "同一张表还列出卡尔加里就业人数从约105.25万人升至105.51万人；失业人数从约7.49万人升至7.81万人。就业人数增加和失业率上升可以同时发生，因为劳动力人数也在变化。"
+          ],
+          "links": [
+            {
+              "label": "统计局卡尔加里都会区月度数据表",
+              "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410045901"
+            },
+            {
+              "label": "统计局11月劳动力调查发布",
+              "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+            }
+          ]
+        },
+        {
+          "heading": "对找工作的人有什么用",
+          "paragraphs": [
+            "如果你正在找工作，这个数据适合当作市场背景：职位竞争可能随行业、经验和季节差异很大，城市平均值不能替代具体岗位信息。统计局说的是卡尔加里CMA，不是市界内每个行业、年龄段或求职者的个人结果。",
+            "因此，筛选岗位时仍要看招聘信息里的经验、工时和资格要求，并结合自己的行业判断；不要只凭一个城市比例推断自己能不能找到工作。"
+          ]
+        }
+      ],
+      "takeaway": "卡尔加里CMA失业率由10月6.6%升至11月6.9%，采用季调三个月移动平均；它是地区背景，不是个人求职概率。",
+      "sourceType": "月度劳动力市场数据",
+      "source": "Statistics Canada",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t007a-eng.htm",
+      "sourceEmbed": {
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t007a-eng.htm",
+        "title": "Labour force characteristics by census metropolitan area, three-month moving average, seasonally adjusted",
+        "publisher": "Statistics Canada",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-06",
+        "reason": "统计局数据表为文字表格，未提供与卡城失业率直接对应的合适预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "calgary-library-youth-borrowing-changes-20261205",
+      "date": "2026-12-05",
+      "dateLabel": "12月5日 · 本地资讯",
+      "sourceDate": "图书馆公告于2026-12-02发布；卡村于2026-12-05核对。",
+      "verifiedAt": "2026-12-05",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城图书馆明年调整青少年借阅：家长不操作，现有权限暂时保留",
+      "summary": "卡尔加里公共图书馆从2027年1月1日起调整部分馆藏的存放和借阅方式。16岁以上读者可自行预约；15岁及以下需要家长或监护人授权。家长若不更改，已有青少年卡会保留当前权限。",
+      "deck": "这次变化不是把所有书下架；关键在于哪些材料需要预约，以及家长要不要调整孩子的借阅权限。",
+      "lede": "明年1月起，卡城公共图书馆会把省府定义的一类受限材料集中存放，读者需要预约借阅。家里有青少年卡的，可以先决定要不要改权限；不操作的话，现有持卡人的权限暂时不变。",
+      "sections": [
+        {
+          "heading": "哪些借阅方式会变",
+          "paragraphs": [
+            "Calgary Public Library（卡尔加里公共图书馆）说，省府要求从2027年1月1日起限制公众图书馆内特定材料的访问。这类材料由省府定义为含有性行为画面呈现的作品。图书馆会把它们与其他馆藏分开放置，但仍可通过预约借阅。",
+            "16岁及以上读者可自行预约；15岁及以下须经家长或监护人授权。"
+          ]
+        },
+        {
+          "heading": "家长现在可以做什么",
+          "paragraphs": [
+            "如果家长不希望孩子在新规生效后访问这类馆藏，可通过图书馆申请表、拨打403-260-2600，或到任一分馆调整青少年卡权限。若不做更改，现有青少年卡会保留当前权限，包括预约借阅这类材料的能力。"
+          ],
+          "links": [
+            {
+              "label": "图书馆公告与青少年卡申请表入口",
+              "url": "https://www.calgarylibrary.ca/library-news/upcoming-service-changes-at-calgary-public-library-in-alignment-with-changes-to-the-libraries-act-and-regulation"
+            }
+          ]
+        }
+      ],
+      "takeaway": "2027年1月1日起，部分馆藏将集中存放并需预约；家长若要调整孩子的青少年卡权限，可线上申请、致电或到分馆办理。",
+      "sourceType": "卡尔加里公共图书馆服务调整",
+      "source": "Calgary Public Library",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.calgarylibrary.ca/library-news/upcoming-service-changes-at-calgary-public-library-in-alignment-with-changes-to-the-libraries-act-and-regulation",
+      "sourceEmbed": {
+        "url": "https://www.calgarylibrary.ca/library-news/upcoming-service-changes-at-calgary-public-library-in-alignment-with-changes-to-the-libraries-act-and-regulation",
+        "title": "Upcoming Service Changes at Calgary Public Library",
+        "publisher": "Calgary Public Library",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-05",
+        "reason": "原始页面未提供可确认与本条内容直接相关的预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "national-heat-pump-rebate-eligibility-20261205",
+      "date": "2026-12-05",
+      "dateLabel": "12月5日 · 生活与住房资讯",
+      "sourceDate": "联邦补贴页面标注更新于2026-11-20；卡村于2026-12-05核对。",
+      "verifiedAt": "2026-12-05",
+      "category": "生活与住房资讯",
+      "categoryClass": "official",
+      "title": "阿省装热泵新补贴可追溯到11月1日：申请预计明年开放，先留好凭证",
+      "summary": "联邦国家热泵补贴的申请入口预计2027年初开放；符合条件的房主，2026年11月1日后安装也可能追溯申请。现在还不能递交申请，先确认设备在合资格名单，并保存发票、付款和安装记录。",
+      "deck": "这不是马上到账的补贴，也不是租客本人可申请；安装日期、设备型号和凭证都会影响资格。",
+      "lede": "如果你是房主，最近正考虑更换暖炉或空调，可以先核对联邦新热泵补贴的规则。申请系统预计明年初开放；11月1日之后安装的设备可能符合追溯资格，但要满足项目条件。",
+      "sections": [
+        {
+          "heading": "什么时候能申请，哪些安装日期算",
+          "paragraphs": [
+            "联邦网页写明，线上申请入口预计在2027年初开放。2026年11月1日及之后安装的热泵可能符合追溯申请条件；此前安装的不符合这项计划。申请现在还没开放，因此不能把补贴当成已批准的钱。"
+          ]
+        },
+        {
+          "heading": "先核设备，再把凭证收好",
+          "paragraphs": [
+            "申请人必须拥有安装热泵的房屋；房子可以出租，但每个家庭最多领一份，房东不能按多套房屋分别申请。设备必须在安装当天的合资格产品名单里，配套型号要符合名单要求。",
+            "官方建议保留发票、收据、付款证明和安装资料。一般家庭金额为2,000加元；符合低至中位收入条件的家庭最高可到10,000加元，但不能超过项目安装总成本。租客可以把这条信息转给房东，自己不能以租客身份申请。"
+          ],
+          "links": [
+            {
+              "label": "联邦补贴资格、设备名单与申请步骤",
+              "url": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits/supplemental-eligibility-program-details.html"
+            }
+          ]
+        }
+      ],
+      "takeaway": "入口预计2027年初开放。房主如果在2026年11月1日后安装，先核对设备资格并保存完整凭证；是否获批仍要等申请审核。",
+      "sourceType": "联邦国家热泵补贴规则",
+      "source": "Environment and Climate Change Canada",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits/supplemental-eligibility-program-details.html",
+      "sourceEmbed": {
+        "url": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits/supplemental-eligibility-program-details.html",
+        "title": "National Heat Pump Rebate: Supplemental eligibility and program details",
+        "publisher": "Government of Canada",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-05",
+        "reason": "原始页面未提供可确认与本条内容直接相关的预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "calgary-renovation-fraud-charges-20261203",
+      "date": "2026-12-03",
+      "dateLabel": "12月3日 · 本地资讯",
+      "sourceDate": "卡城警方于2026-12-02 12:54（America/Edmonton）发布；卡村于2026-12-03核对。案件发生于2026年6月起的调查，警方称2026-12-01在Chestermere逮捕被告。",
+      "verifiedAt": "2026-12-03",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城装修案报损超5万元：分包商或受影响者可向警方提供线索",
+      "summary": "卡城警方称，一名承包商被控在装修项目收款后没有支付分包商已完成工程的费用；目前报告损失超过5万加元。被告定于12月4日出庭，指控尚未审理；可能受影响者或知情人可联系警方。",
+      "deck": "警方调查指向分包商款项，不代表涉案屋主或商家也有不当行为。",
+      "lede": "卡城警方调查一宗装修工程纠纷相关的诈骗指控，已报告损失超过5万加元。警方说，涉案承包商被指收了屋主或商家的工程款后，没有付给做完工程的分包商；目前仍是指控，案件还没审理。",
+      "sections": [
+        {
+          "heading": "警方目前确认了什么",
+          "paragraphs": [
+            "警方说，调查始于2026年6月，调查人员认为有人以承包商身份、使用多个名字在卡城承接装修工作，再雇分包商施工。警方指称，屋主或商家付款后，分包商没有收到已完成工程的费用；目前报告损失超过5万加元。",
+            "警方于12月1日在Chestermere逮捕一名卡城男子，并提出三项超过5,000加元的诈骗指控及两项低于5,000加元的诈骗指控。他定于12月4日再次出庭。是否有罪须由法院审理。"
+          ]
+        },
+        {
+          "heading": "如果你可能受影响",
+          "paragraphs": [
+            "如果你是相关装修项目的分包商，或掌握可供警方核实的资料，可以拨打卡城警方非紧急电话403-266-1234。通报没有说涉案屋主或商家本身被控；不要只凭相似姓名或公司名称推断他人涉案。"
+          ],
+          "links": [
+            {
+              "label": "卡城警方原始通报",
+              "url": "https://newsroom.calgary.ca/police-charge-man-in-renovation-fraud-investigation/"
+            },
+            {
+              "label": "卡城网中文线索",
+              "url": "https://kacheng.ca/zh-hant/news/calgary-police-charge-man-renovation-fraud-seek-victims-2026/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "这是尚未审理的诈骗指控。警方已报损失超过5万元；认为可能受影响或有线索的人可拨403-266-1234。",
+      "sourceType": "卡城警方案件通报",
+      "source": "Calgary Police Service；卡城网 KaCheng（中文线索）",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://newsroom.calgary.ca/police-charge-man-in-renovation-fraud-investigation/",
+      "sourceEmbed": {
+        "url": "https://newsroom.calgary.ca/police-charge-man-in-renovation-fraud-investigation/",
+        "title": "Police charge man in renovation fraud investigation",
+        "publisher": "Calgary Police Service",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-03",
+        "reason": "警方新闻室的分享图为通用机构标识，与案件现场无直接关系；不作为配图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "alberta-student-loan-bill218-20261203",
+      "date": "2026-12-03",
+      "dateLabel": "12月3日 · 教育与财务",
+      "sourceDate": "Bill 218于2026-11-30在阿省议会通过一读；卡村于2026-12-03核对议会Dashboard、议事记录和法案文本。",
+      "verifiedAt": "2026-12-03",
+      "category": "教育与财务资讯",
+      "categoryClass": "official",
+      "title": "阿省学生贷款拟从2027年7月停计息：Bill 218 刚过一读，还没成法",
+      "summary": "阿省Bill 218提出自2027年7月1日起不再对省级学生贷款收取后续利息，但11月30日只通过了一读，仍是法案提案。若通过，生效前已累计的利息仍须偿还；现在不能按新规则估算或减少贷款余额。",
+      "deck": "在读学生和刚毕业的借款人可以先看清楚：这是提案，不是已生效的还款政策。",
+      "lede": "阿省议会提出一项可能影响学生贷款利息的法案，但目前只过了一读，不能当成已经免息。法案写的是从2027年7月1日起不再收取之后的利息；此前已经累计的利息仍保留。",
+      "sections": [
+        {
+          "heading": "目前走到哪一步",
+          "paragraphs": [
+            "阿省议会Dashboard和11月30日议事记录显示，Bill 218于11月30日通过一读。议会程序还没走完，法案现在不是现行政策，也没有改变借款人的账单。"
+          ]
+        },
+        {
+          "heading": "如果法案通过，草案写了什么",
+          "paragraphs": [
+            "法案文本提出，自2027年7月1日起，相关省级学生贷款不再继续计息；2027年7月1日之前已经累计的利息不因此免除。法案仍可能在后续审议中修改或未获通过，所以借款人目前仍应按现行贷款条款安排还款。"
+          ],
+          "links": [
+            {
+              "label": "阿省议会法案状态",
+              "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?anchor=b20261201&btn=g&legl=31&rx=625&sectiona=b&session=2"
+            },
+            {
+              "label": "Bill 218 法案文本",
+              "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-218.pdf"
+            }
+          ]
+        }
+      ],
+      "takeaway": "截至12月3日，Bill 218只过了一读；提案若通过，拟从2027年7月1日起停止新增省级学生贷款利息，但不免除此前累积的利息。",
+      "sourceType": "阿省学生贷款法案提案",
+      "source": "Legislative Assembly of Alberta",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?anchor=b20261201&btn=g&legl=31&rx=625&sectiona=b&session=2",
+      "sourceEmbed": {
+        "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?anchor=b20261201&btn=g&legl=31&rx=625&sectiona=b&session=2",
+        "title": "Assembly Dashboard: Bill 218",
+        "publisher": "Legislative Assembly of Alberta",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-03",
+        "reason": "议会状态页与法案PDF没有与卡片内容直接相关的新闻预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "bearspaw-water-restrictions-delay-20261201",
+      "date": "2026-12-01",
+      "dateLabel": "12月1日整理 · 12月8日市府状态复核",
+      "sourceDate": "卡城市府于2026-12-07发布最新进度：原Bearspaw南供水管已完成回灌，正在冲洗、循环并做水质检测；若检测与系统恢复按计划进行，预计本周稍后解除限水。卡村于2026-12-08核对，第四级限水页面仍列Restrictions in effect。",
+      "verifiedAt": "2026-12-08",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城第四级限水仍未正式解除：市府等水质检测通过后再逐步恢复",
+      "summary": "市府12月7日说，原供水管已灌满，接下来要冲洗、循环和检测水质；确认安全后才会逐步开阀、启动水泵。预计本周稍后解除，但截至12月8日早间，Stage 4仍有效。",
+      "deck": "“预计本周解除”还不是解禁通知；户外用水先按Stage 4规定。",
+      "lede": "卡城第四级限水截至12月8日早间仍有效。市府最新进度是原管线已灌满，正在冲洗和检测；水质确认安全后，才会逐步恢复供水系统。官方希望本周稍后解除限制，但时间仍取决于检测结果。",
+      "sections": [
+        {
+          "heading": "管线已灌满，水质检测还没走完",
+          "paragraphs": [
+            "市府12月7日更新说，原Bearspaw South Feeder Main已完成最后一段回灌，接下来冲洗并循环管线里的水，再采样检测。检测结果大约需要24小时；确认水质安全后，工作人员才会逐步打开阀门、启动水泵，并监测系统稳定。",
+            "市府预计本周稍后恢复原管线并解除限制，但这是按计划推进时的预期。12月8日早间，官方限水页仍显示全市Stage 4有效。"
+          ],
+          "links": [
+            {
+              "label": "市府12月7日管线与限水进度",
+              "url": "https://newsroom.calgary.ca/water-restrictions-are-anticipated-to-be-lifted-later-this-week-december/"
+            },
+            {
+              "label": "市府当前Stage 4规则与状态",
+              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html"
+            }
+          ]
+        },
+        {
+          "heading": "解除前仍按第四级要求用水",
+          "paragraphs": [
+            "Stage 4期间，全市禁止户外使用市政饮用水。市府正式更新前，不要因为“预计本周解除”就恢复洗车、浇花或户外清洁；有特定例外需求时先查看官方规则页。"
+          ],
+          "links": [
+            {
+              "label": "Bearspaw供水工程最新页面",
+              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main.html"
+            }
+          ]
+        }
+      ],
+      "takeaway": "12月8日早间第四级限水仍有效。市府说水质检测通过后才会逐步恢复，预计本周稍后解除；户外用水先等正式通知。",
+      "sourceType": "市府供水工程与公共服务更新",
+      "source": "The City of Calgary",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://newsroom.calgary.ca/water-restrictions-are-anticipated-to-be-lifted-later-this-week-december/",
+      "sourceEmbed": {
+        "url": "https://newsroom.calgary.ca/water-restrictions-are-anticipated-to-be-lifted-later-this-week-december/",
+        "title": "Water restrictions are anticipated to be lifted later this week",
+        "publisher": "The City of Calgary",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-08",
+        "reason": "市府最新进度页未提供与检测进度直接对应的新闻预览图，使用纯文字来源卡。"
       }
     },
     {
@@ -125,112 +1084,6 @@
         "status": "embedded-source-card",
         "checkedAt": "2026-12-01",
         "reason": "机场新闻稿自带与节日客流公告相关的现场图片，使用原图URL来源卡片。"
-      }
-    },
-    {
-      "id": "emo-orchestra-calgary-20261201",
-      "date": "2026-12-01",
-      "dateLabel": "12月1日 · 约会灵感",
-      "sourceDate": "Ticketmaster售票页于2026-12-01列出2026-12-03 20:00场次；页面标注18:30开门及All Ages Welcome。",
-      "verifiedAt": "2026-12-01",
-      "category": "约会灵感",
-      "categoryClass": "culture",
-      "title": "周四听 emo 配管弦乐：Emo Orchestra 6点半开门，所有年龄可入场",
-      "summary": "Emo Orchestra与The Spill Canvas将于12月3日晚上8点在Grey Eagle Event Centre演出，6:30开门，所有年龄可入场。编制把经典emo歌曲改为管弦乐演出，并有Greywind同场；票价及余票以售票页实时信息为准。",
-      "deck": "如果你听过Taking Back Sunday或Fall Out Boy，这场把熟悉的emo歌编成交响乐现场。",
-      "lede": "本周四晚上，Emo Orchestra会把经典emo歌曲搬进管弦乐现场。演出在Grey Eagle Event Centre，6:30开门、8点开始，售票页标注所有年龄可入场。",
-      "sections": [
-        {
-          "heading": "演出时间和阵容",
-          "paragraphs": [
-            "演出日期为12月3日（周四）晚上8点，6:30开门。Emo Orchestra与The Spill Canvas、特别嘉宾Greywind同台；曲目介绍提到Taking Back Sunday、Fall Out Boy、A Day to Remember、The Used等乐队的歌曲。"
-          ],
-          "links": [
-            {
-              "label": "Ticketmaster活动与票务页面",
-              "url": "https://www.ticketmaster.ca/event/11006545776B26CB?CAMEFROM=CFC_GREY_EAGLE_EVENT_CENTRE_WEB_WEBSITE_EMO-ORCHESTRA"
-            }
-          ]
-        },
-        {
-          "heading": "年龄、票价和语言",
-          "paragraphs": [
-            "售票页写明所有年龄可入场，座位为预留座位。页面可能显示不同票种与手续费；价格和余票会变化，购票前以售票页为准。活动页面没有注明演出介绍或现场交流是否提供中文。"
-          ]
-        }
-      ],
-      "takeaway": "12月3日（周四）20:00开演、18:30开门，所有年龄可入场；票价和余票以Ticketmaster实时页面为准。",
-      "sourceType": "有明确日期的现场音乐演出",
-      "source": "Ticketmaster；Grey Eagle Event Centre",
-      "author": "卡村 KACUN · AI 资讯整理",
-      "url": "https://www.ticketmaster.ca/event/11006545776B26CB?CAMEFROM=CFC_GREY_EAGLE_EVENT_CENTRE_WEB_WEBSITE_EMO-ORCHESTRA",
-      "sourceEmbed": {
-        "url": "https://www.ticketmaster.ca/event/11006545776B26CB?CAMEFROM=CFC_GREY_EAGLE_EVENT_CENTRE_WEB_WEBSITE_EMO-ORCHESTRA",
-        "title": "Emo Orchestra w/ The Spill Canvas",
-        "publisher": "Ticketmaster",
-        "thumbnail": "https://s1.ticketm.net/dam/e/ff8/06962307-b24c-4535-922e-b4ca85e6fff8_EVENT_DETAIL_PAGE_16_9.jpg",
-        "thumbnailAlt": "Emo Orchestra活动主视觉"
-      },
-      "imageAttempt": {
-        "status": "embedded-source-card",
-        "checkedAt": "2026-12-01",
-        "reason": "售票页显示该场演出的活动主视觉，使用与演出直接相关的原图URL。"
-      }
-    },
-    {
-      "id": "spruce-meadows-christmas-market-final-20261201",
-      "date": "2026-12-01",
-      "dateLabel": "12月1日 · 吃喝玩乐",
-      "sourceDate": "Spruce Meadows官方FAQ于2026-12-01仍列最后一轮2026-12-04至06场次、时段、年龄与票价；实时余票以售票页为准。",
-      "verifiedAt": "2026-12-01",
-      "category": "吃喝玩乐",
-      "categoryClass": "culture",
-      "title": "Spruce Meadows 圣诞市集只剩最后一周末：周五晚场仅限18岁以上",
-      "summary": "Spruce Meadows International Christmas Market最后一轮为12月4–6日，地址是18011 Spruce Meadows Way SW。周五12–18时全年龄，18–21时限18岁以上；周六10–19时、周日10–18时全年龄。成人20加元，3–12岁儿童及65岁以上长者12加元另加GST，2岁以下免费，普通停车含在门票内。",
-      "deck": "周五晚场是18+，带孩子的话选白天或周末。门票余量以主办方实时页面为准。",
-      "lede": "Spruce Meadows圣诞市集本周末进入今年最后一轮。周五晚上6点后是18岁以上场；带孩子逛的话，选周五白天或周六、周日。",
-      "sections": [
-        {
-          "heading": "日期、时段和地点",
-          "paragraphs": [
-            "最后一轮为12月4日（周五）至6日（周日），地点在18011 Spruce Meadows Way SW。周五12:00–18:00全年龄，18:00–21:00仅限18岁以上；周六10:00–19:00、周日10:00–18:00全年龄。"
-          ],
-          "links": [
-            {
-              "label": "Spruce Meadows官方FAQ",
-              "url": "https://www.sprucemeadows.com/icm-faq/"
-            }
-          ]
-        },
-        {
-          "heading": "门票与现场安排",
-          "paragraphs": [
-            "成人票20加元，3–12岁儿童和65岁以上长者12加元，另加GST；2岁及以下免费。普通停车包含在门票内。主办方说门票可网上或现场购买，但现场票视余量而定；目前实时余票未独立确认。FAQ没有说明活动语言，不暗示提供中文服务。"
-          ],
-          "links": [
-            {
-              "label": "活动及购票入口",
-              "url": "https://www.sprucemeadows.com/christmasmarket/"
-            }
-          ]
-        }
-      ],
-      "takeaway": "最后一轮是12月4–6日；周五18:00–21:00仅限18岁以上。票价与停车信息已列，实时余票未确认。",
-      "sourceType": "有明确日期的季节性公共活动",
-      "source": "Spruce Meadows",
-      "author": "卡村 KACUN · AI 资讯整理",
-      "url": "https://www.sprucemeadows.com/icm-faq/",
-      "sourceEmbed": {
-        "url": "https://www.sprucemeadows.com/icm-faq/",
-        "title": "International Christmas Market FAQs",
-        "publisher": "Spruce Meadows",
-        "thumbnail": null,
-        "thumbnailAlt": null
-      },
-      "imageAttempt": {
-        "status": "text-source-card",
-        "checkedAt": "2026-12-01",
-        "reason": "官方FAQ的社交图片未确认直接对应最后一轮现场；不使用通用宣传图，保留纯文字来源卡。"
       }
     },
     {
@@ -458,20 +1311,20 @@
     {
       "id": "haidilao-northland-20261028",
       "date": "2026-10-28",
-      "dateLabel": "持续更新 · 首次整理 10月28日 · 12月1日复核",
-      "sourceDate": "卡城市府牌照API于2026-12-01返回HAIDILAO HOT POT为Licensed，首次签发日为2026-11-02；Haidilao Canada官方Linktree于2026-12-01仍列出Brentwood预约及排队入口。",
-      "verifiedAt": "2026-12-01",
+      "dateLabel": "持续追踪 · 最近核对2026-12-10",
+      "sourceDate": "卡城市府营业执照API于2026-12-10仍列HAIDILAO HOT POT / Licensed；Haidilao Canada官方Linktree列有Brentwood预约入口，但未见Northland正式开业公告。",
+      "verifiedAt": "2026-12-10",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
-      "title": "海底捞卡城首店进度追踪：牌照列为 Licensed，店方营业状态仍待确认",
-      "summary": "市府公开牌照数据仍列Northland Village的HAIDILAO HOT POT为Licensed；品牌官方Linktree仍显示Brentwood预约和线上排队入口。牌照及入口都不能单独证明门店已经营业；公开页面仍未确认营业时间、可预约时段或现场排队状态。",
-      "deck": "主页上方的常驻追踪条，点开看同一篇持续更新记录；不计入每日新闻卡片。",
-      "lede": "这篇是海底捞卡城首店的持续跟进记录，不是每日新闻卡。市府牌照记录仍显示Licensed，品牌官方链接仍列预约和排队入口；实际开门、营业时间和实时等位情况还没有店方直接确认。",
+      "title": "海底捞卡城首店追踪：Northland Village许可仍有效，营业未确认",
+      "summary": "市府牌照数据仍列Licensed；海底捞加拿大官方入口列有Brentwood预约链接，但未见Northland店开业公告。牌照不等于已经营业，Northland正式开业和接客状态仍未确认。",
+      "deck": "这是一篇持续更新的追踪稿：首页一行提示链接到这里，不另发每日重复卡。",
+      "lede": "Northland Village海底捞目前仍只能确认市府牌照记录有效，不能据此判断门店已经接客。品牌加拿大官方入口里可见Brentwood预约链接，但没有Northland店的正式开业日期或营业安排。",
       "sections": [
         {
           "heading": "市府牌照记录仍显示 Licensed",
           "paragraphs": [
-            "卡城市府公开牌照API于12月1日仍返回HAIDILAO HOT POT，地址为#3140 5111 Northland Dr NW，首次签发于11月2日，牌照字段显示Licensed。它确认的是许可记录，不代表门店当天正在接客。"
+            "卡城市府公开牌照API于12月3日返回HAIDILAO HOT POT，地址为#3140 5111 Northland Dr NW，社区为Brentwood，首次签发日期为11月2日，jobstatusdesc为Licensed。这确认的是许可记录，不代表门店当天正在接客。"
           ],
           "links": [
             {
@@ -487,7 +1340,7 @@
         {
           "heading": "品牌入口还在，但预约详情看不全",
           "paragraphs": [
-            "Haidilao Canada官方Linktree仍列出Brentwood预约和线上排队入口。公开页面没有显示可确认的营业时间、可预约时段或实时排队状态。"
+            "Haidilao Canada官方Linktree于12月3日仍列出Brentwood预约入口和线上排队入口。公开页面没有显示可确认的营业时间、可预约时段或实时排队状态。"
           ],
           "links": [
             {
@@ -515,11 +1368,106 @@
           "paragraphs": [
             "若店方直接公布开门时间、实际营业状态或可核实的预约变化，会更新这篇记录，不另建重复的每日卡片。"
           ]
+        },
+        {
+          "heading": "合作机构列出12月8日现场招聘会",
+          "paragraphs": [
+            "Prospect Human Services 的活动页列出一场与 Haidilao Hot Pot 合作的招聘会：12月8日14:00–17:00，地点为 Northland Village 的 Unit #3140 – 5111 Northland Drive NW。页面称求职者可现场见招聘团队并面试，岗位包括前厅、传菜、备料和后厨；需有在加拿大合法工作的资格，并建议带简历。",
+            "这是合作活动主办方对招聘会的说明，不是海底捞门店正式开业公告。市府牌照状态和招聘活动都不能证明门店当天正在营业；开业日、营业时间、价格、菜单及实时排队仍未由店方确认。"
+          ],
+          "links": [
+            {
+              "label": "Prospect Human Services 招聘活动说明及登记入口",
+              "url": "https://www.prospectnow.ca/events/hiring-event-with-haidilao-hot-pot/"
+            },
+            {
+              "label": "卡城市府营业执照数据",
+              "url": "https://data.calgary.ca/resource/vdjc-pybd.json?$where=upper(tradename)%20like%20%27%25HAIDILAO%25%27&$limit=20"
+            }
+          ]
+        },
+        {
+          "heading": "12月7日复核：许可与招聘会都不能代替开业公告",
+          "paragraphs": [
+            "卡城市府牌照API于12月7日仍把 #3140 5111 Northland Drive NW 的 HAIDILAO HOT POT 列为 Licensed，首次签发日期为11月2日。牌照状态只证明许可记录，不证明门店已经接客。",
+            "Prospect Human Services 页面于12月7日仍列出12月8日14:00–17:00的现场招聘会。页面把活动地点写为 Haidilao Calgary Unit 3140 – 5111 Northland Drive N.W.，由Prospect主办并与Haidilao合作。活动本身不是开业公告。",
+            "海底捞加拿大官方Linktree仍列Brentwood预约与线上排队入口，但当前页面没有给出可确认的营业时间或实时排队状态。开业日、是否已营业、菜单、价格和营业时间仍未确认；后续新进展继续更新在这篇，不另发重复卡片。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府HAIDILAO HOT POT牌照记录",
+              "url": "https://data.calgary.ca/resource/vdjc-pybd.json?$where=upper(tradename)%20like%20%27%25HAIDILAO%25%27&$limit=20"
+            },
+            {
+              "label": "Prospect Human Services招聘会说明",
+              "url": "https://www.prospectnow.ca/events/hiring-event-with-haidilao-hot-pot/"
+            },
+            {
+              "label": "Haidilao Canada官方入口",
+              "url": "https://linktr.ee/haidilaoca"
+            }
+          ]
+        },
+        {
+          "heading": "12月8日早间复核：今日有招聘会，仍非开业公告",
+          "paragraphs": [
+            "卡城市府公开营业执照API今天查询仍列HAIDILAO HOT POT，地址为#3140 5111 Northland Dr NW，状态Licensed。该状态说明许可记录，不代表门店已经接客。",
+            "Prospect Human Services页面列出今天14:00–17:00在上述地址举行现场招聘会，并注明与Haidilao Hot Pot合作。页面说明求职者可以和招聘团队见面并面试；活动是否举行和招聘安排不等同于正式开业消息。",
+            "Haidilao Canada官方Linktree目前列出Brentwood预约入口和线上排队入口，但没有给出Northland店可核实的营业时间或实时排队状态。店方正式开业日、今天是否对顾客营业、菜单、价格和服务仍未确认。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府HAIDILAO HOT POT牌照记录",
+              "url": "https://data.calgary.ca/resource/vdjc-pybd.json?$where=upper(tradename)%20like%20%27%25HAIDILAO%25%27&$limit=20"
+            },
+            {
+              "label": "Prospect Human Services招聘会说明",
+              "url": "https://www.prospectnow.ca/events/hiring-event-with-haidilao-hot-pot/"
+            },
+            {
+              "label": "Haidilao Canada官方入口",
+              "url": "https://linktr.ee/haidilaoca"
+            }
+          ]
+        },
+        {
+          "heading": "12月9日复核：牌照仍有效，开业仍未确认",
+          "paragraphs": [
+            "卡城市府公开营业执照数据仍列HAIDILAO HOT POT，地址为#3140 5111 Northland Dr NW，社区为Brentwood，首次签发日期为11月2日，状态Licensed，许可到期日为2027年11月1日。牌照记录证明许可状态，不证明门店已对顾客营业。",
+            "海底捞加拿大官方Linktree仍列Brentwood预约入口，没有公布Northland店的开业日期、营业时间、菜单或价格；也未看到店方确认正在接客。Prospect的12月8日招聘会已过期，不作为开业证据。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府HAIDILAO HOT POT牌照记录",
+              "url": "https://data.calgary.ca/resource/vdjc-pybd.json?$where=upper(tradename)%20like%20%27%25HAIDILAO%25%27&$limit=20"
+            },
+            {
+              "label": "海底捞加拿大官方入口",
+              "url": "https://linktr.ee/haidilaoca"
+            }
+          ]
+        },
+        {
+          "heading": "12月10日复核：牌照仍有效，品牌入口仍无Northland开业公告",
+          "paragraphs": [
+            "卡城市府营业执照公开数据今天查询仍列出HAIDILAO HOT POT，地址为#3140 5111 Northland Dr NW，状态Licensed，首次签发日期为11月2日，许可到期日为2027年11月1日。这个记录证明的是营业许可状态，不代表餐厅已对顾客开放。",
+            "海底捞加拿大官方Linktree仍列有Brentwood预约入口，没有列出Northland门店预约，也没有公布该店的正式开业日或营业安排。开业日、是否已接客、营业时间、菜单、价格和实时排队仍未确认。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府HAIDILAO HOT POT牌照记录",
+              "url": "https://data.calgary.ca/resource/vdjc-pybd.json?$where=upper(tradename)%20like%20%27%25HAIDILAO%25%27&$limit=20"
+            },
+            {
+              "label": "Haidilao Canada官方入口",
+              "url": "https://linktr.ee/haidilaoca"
+            }
+          ]
         }
       ],
-      "takeaway": "市府牌照字段仍为Licensed，品牌官方Linktree仍列预约及排队入口；开门营业、营业时间和实时预约情况尚未得到店方直接确认。",
-      "sourceType": "卡城市府营业执照数据；品牌官方入口；第三方试营业线索未获确认",
-      "source": "The City of Calgary；Haidilao Canada；第三方未确认线索",
+      "takeaway": "截至12月10日，市府牌照仍列Licensed，但这不代表门店已经营业；品牌官方入口未公布Northland店开业日期或服务状态。",
+      "sourceType": "卡城市府营业执照数据；合作机构现场招聘公告；品牌加拿大入口",
+      "source": "The City of Calgary；Prospect Human Services；Haidilao Canada",
       "author": "卡村 KACUN · AI 资讯整理",
       "url": "https://linktr.ee/haidilaoca",
       "sourceEmbed": {
@@ -531,12 +1479,12 @@
       },
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-12-01",
-        "reason": "市府牌照记录和品牌官方链接页为文字信息；未确认与卡城门店直接对应、适合作为预览的图片，保留纯文字来源卡。"
+        "checkedAt": "2026-12-09",
+        "reason": "本次核对使用市府开放数据和品牌官方Linktree，均没有与Northland门店现场直接相关的可用图片；保留纯文字来源卡。"
       },
       "isTracker": true,
-      "trackerStatus": "牌照列 Licensed；店方营业状态待确认",
-      "trackerLabel": "海底捞开业进度"
+      "trackerStatus": "市府牌照仍列Licensed；官方入口未见Northland开业公告，实际营业未确认。",
+      "trackerLabel": "海底捞Northland店：牌照有效，开业未确认"
     },
     {
       "id": "ties-mental-health-funding-cuts-20261126",
@@ -2317,13 +3265,13 @@
     {
       "id": "calgary-fatal-shooting-bowness-20261116",
       "date": "2026-11-16",
-      "dateLabel": "11月16日 · 本地资讯",
-      "sourceDate": "警方通报日期：2026-11-15；警方称枪击约于2026-11-15 08:50发生",
-      "verifiedAt": "2026-11-16",
+      "dateLabel": "11月16日案件 · 12月3日警方线索更新",
+      "sourceDate": "案件发生于2026-11-15；Calgary Police Service 于2026-12-01 14:35发布寻找关联白色SUV的第二次更新；卡村于2026-12-03核对。",
+      "verifiedAt": "2026-12-03",
       "category": "本地资讯",
       "categoryClass": "official",
-      "title": "警方通报 Bowness 超市停车场致命枪击：事发于昨天上午",
-      "summary": "警方称，11月15日上午约8:50，Real Canadian Superstore 停车场发生枪击，一名男子被发现死亡。警方在当日通报时称相信属孤立事件、当时没有持续公共风险，且尚无人被捕。",
+      "title": "Bowness 超市停车场致命枪击：警方仍在寻找关联白色 SUV",
+      "summary": "警方12月1日再次征集线索，称正在寻找可能与Bowness超市停车场枪击案有关的白色2007–2014 Chevrolet Tahoe或Suburban，特征包括尾门/后保险杠生锈、排气声较大、没有侧踏板。事发于11月15日；警方当时称暂未发现持续公共威胁。知情人或有Silver Springs行车记录仪/监控画面者可拨403-266-1234。",
       "deck": "这是警方11月15日发布的案件通报；其中关于公共风险和拘捕情况仅代表通报发布时的信息。",
       "lede": "Calgary Police Service 于11月15日通报，Bowness 的 Real Canadian Superstore 停车场发生致命枪击。以下仅按警方原文记录地点、时间和当时公布的调查状态，不推测身份或动机。",
       "sections": [
@@ -2350,21 +3298,33 @@
           "paragraphs": [
             "原通报请目击者或持有行车记录仪、监控录像的人致电403-266-1234。若需了解案件后续，应以警方原文及其最新公告为准。"
           ]
+        },
+        {
+          "links": [
+            {
+              "url": "https://newsroom.calgary.ca/update-2-police-seek-assistance-identifying-vehicle-linked-to-fatal-shooting/",
+              "label": "Calgary Police Service 12月1日更新"
+            }
+          ],
+          "paragraphs": [
+            "警方12月1日发布第二次更新，寻找可能与案件有关的白色SUV，车型可能为2007至2014年Chevrolet Tahoe或Suburban；尾门或后保险杠有锈、排气声较大、没有侧踏板。警方请掌握情况或有Silver Springs行车记录仪、监控画面的人拨打403-266-1234。"
+          ],
+          "heading": "12月1日警方再次征集车辆线索"
         }
       ],
-      "takeaway": "警方11月15日通报称一名男子死亡，并记录了当时的风险评估与线索征集；本文不推测受害者身份、嫌疑人或动机。",
+      "takeaway": "警方12月1日仍在找一辆白色Tahoe/Suburban关联车；线索或Silver Springs影像请拨403-266-1234。",
       "sourceType": "警方通报",
       "source": "Calgary Police Service",
       "author": "Calgary Police Service",
-      "url": "https://newsroom.calgary.ca/police-investigate-fatal-shooting-26527754/",
+      "url": "https://newsroom.calgary.ca/update-2-police-seek-assistance-identifying-vehicle-linked-to-fatal-shooting/",
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-11-16",
-        "reason": "使用警方原始通报来源卡片；未确认可直接对应案件且适合展示的来源页图片。"
+        "checkedAt": "2026-12-03",
+        "reason": "警方更新配有需辨认车辆图片，但为避免生成/转存图片，保留纯文字来源卡并链接原始通报。"
       },
       "sourceEmbed": {
-        "url": "https://newsroom.calgary.ca/police-investigate-fatal-shooting-26527754/",
-        "title": "Police Investigate Fatal Shooting",
+        "url": "https://newsroom.calgary.ca/update-2-police-seek-assistance-identifying-vehicle-linked-to-fatal-shooting/",
+        "title": "Update #2: Police seek assistance identifying vehicle linked to fatal shooting",
         "publisher": "Calgary Police Service",
         "thumbnail": null,
         "thumbnailAlt": null
@@ -2373,44 +3333,48 @@
     {
       "id": "canyon-meadows-elevator-modernization-20261116",
       "date": "2026-11-16",
-      "dateLabel": "11月16日 · 12月1日复核",
-      "sourceDate": "Calgary Transit 官方 GTFS 页面于2026-11-28仍列电梯停运：2026-11-09 04:20至2026-12-03 02:30 Alberta Time。",
-      "verifiedAt": "2026-12-01",
+      "dateLabel": "11月16日整理 · 12月9日Transit状态复核",
+      "sourceDate": "Calgary Transit电梯与服务更新于2026-12-09仍列Canyon Meadows站电梯停运至2026-12-18 02:30；Brentwood站恢复日期仍未公布。",
+      "verifiedAt": "2026-12-09",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "Canyon Meadows 站电梯维修至12月3日：无法走楼梯可搭接驳车",
-      "summary": "Calgary Transit 当前 GTFS 仍列 Canyon Meadows Station 电梯因现代化改造停用，预计12月3日凌晨2:30恢复；站台可走楼梯或扶梯，不能走楼梯的乘客可搭替代接驳车。",
-      "deck": "电梯停用不等于车站完全无法进入；接驳车连接 Canyon Meadows 与 Fish Creek-Lacombe 红线站。",
-      "lede": "Calgary Transit 当前服务数据仍列 Canyon Meadows Station 电梯停用至12月3日凌晨2:30。站台只能走楼梯或扶梯；不能使用楼梯的乘客可搭替代接驳车，出发前请查看实时通知和乘车点说明。",
+      "title": "Canyon Meadows电梯预计12月19日恢复；Brentwood站恢复日未定",
+      "summary": "Canyon Meadows站电梯预计12月18日凌晨2:30恢复；不能走楼梯的乘客可搭接驳到Fish Creek-Lacombe。Brentwood站电梯自12月3日起停用，Transit仍未给出恢复日。",
+      "deck": "两站的恢复时间不一样，且只有Canyon Meadows页面列有替代接驳。",
+      "lede": "如果出行需要用电梯，先看你要去的是哪一站。Transit目前列出Canyon Meadows电梯预计12月19日凌晨2:30恢复，并提供接驳安排；Brentwood站电梯则仍没有预计恢复日期。",
       "sections": [
         {
-          "heading": "电梯关闭期间的车站通行",
+          "heading": "Canyon Meadows：预计12月19日恢复",
           "paragraphs": [
-            "Calgary Transit 当前 GTFS 仍列 Canyon Meadows Station 电梯因现代化改造关闭，时段为11月9日04:20至12月3日02:30。站台可走楼梯或扶梯；这不是整座车站关闭。"
-          ],
-          "links": [
-            {
-              "label": "Calgary Transit 电梯停运与替代安排",
-              "url": "https://www.calgarytransit.com/rider-information/escalator-outages.html"
-            }
+            "Calgary Transit服务更新目前列Canyon Meadows站电梯于11月9日4:20起停运，预计12月18日2:30结束。停运期间站台只能经楼梯或扶梯到达；不能使用楼梯的乘客可搭替代接驳车到Fish Creek-Lacombe站。"
           ]
         },
         {
-          "heading": "无法使用楼梯时的接驳方向",
+          "heading": "Brentwood：恢复日期暂未确定",
           "paragraphs": [
-            "无法使用楼梯的乘客可从 Canyon Meadows 巴士环线搭接驳车前往 Fish Creek-Lacombe，以接驳红线。乘火车抵达 Fish Creek-Lacombe 后，可在南入口附近乘车返回 Canyon Meadows 巴士环线、Park & Ride 或 Cantrell Drive 入口。"
+            "Transit页面另列Brentwood站电梯自12月3日起停用，预计恢复时间为TBD（待定）。页面没有为这处停运列出接驳说明。若你依赖电梯通行，出门前再查Transit最新状态和当天站内指示。"
+          ],
+          "links": [
+            {
+              "label": "Calgary Transit当前电梯/扶梯状态与接驳信息",
+              "url": "https://www.calgarytransit.com/rider-information/escalator-outages.html"
+            },
+            {
+              "label": "Calgary Transit服务更新",
+              "url": "https://www.calgarytransit.com/content/transit/en/home/service-updates.html"
+            }
           ]
         }
       ],
-      "takeaway": "Calgary Transit 当前数据仍列电梯关闭至12月3日02:30；不能使用楼梯的乘客可搭替代接驳车，出门前核对实时服务更新。",
+      "takeaway": "Canyon Meadows电梯预计12月19日02:30恢复并有接驳；Brentwood恢复时间仍未定，出发前查Transit页面。",
       "sourceType": "公共交通服务提醒",
       "source": "Calgary Transit",
       "author": "Calgary Transit",
       "url": "https://www.calgarytransit.com/rider-information/escalator-outages.html",
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-11-26",
-        "reason": "Calgary Transit GTFS 当前仍列该电梯停运及替代接驳安排；未确认直接对应的预览图，使用纯文字卡片。"
+        "checkedAt": "2026-12-09",
+        "reason": "Calgary Transit当前GTFS明确延长停运并说明替代接驳；没有确认直接相关的预览图，使用纯文字来源卡。"
       },
       "sourceEmbed": {
         "url": "https://www.calgarytransit.com/rider-information/escalator-outages.html",
@@ -2812,59 +3776,48 @@
     {
       "id": "bearspaw-edgemont-pressure-work-20261114",
       "date": "2026-11-14",
-      "dateLabel": "11月14日整理 · 12月1日状态更新",
-      "sourceDate": "市府维修公告发布于2026-11-13；Calgary Transit 官方 GTFS 页面于2026-11-28仍列线路和站点调整，页面说明“until further notice”，结构化结束时间列为2026-11-28 23:59 Alberta Time。",
-      "verifiedAt": "2026-12-01",
+      "dateLabel": "11月14日整理 · 12月10日Transit通知复核",
+      "sourceDate": "Calgary Transit GTFS临时通知于2026-12-10复核：站点#6250通知有效期至2026-12-10 23:59，列出7条受影响线路及约北移45米的临时站。",
+      "verifiedAt": "2026-12-10",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "档案｜Edgemont 临时公交站调整曾影响7条线路；市府称供水管11月30日预计恢复",
-      "summary": "市府11月30日称Edgemont feeder预计当天恢复供水服务；Calgary Transit当前列表已不再显示这项临时站点调整。但这不足以独立证明现场站点标志已全部撤除，乘客仍应看实时线路和站牌。本文保留原调整信息及当前核对结果。",
-      "deck": "公交页面的结束字段与说明文字不一致；出发前看实时线路，不要把11月28日当作确定解封时间。",
-      "lede": "Edgemont 水管维修相关的公交调整仍出现在 Calgary Transit 官方页面。受影响线路包括54、77、129、154、704、706和818，北行站#6250临时停用，替代站在北侧约45米；但官方页面对结束时间写法不一致。",
+      "title": "Edgemont北行站#6250临时站提醒：通知今晚到期，恢复情况待确认",
+      "summary": "Transit通知列出的有效期到12月10日23:59；路线54、77、129、154、704、706和818使用原站北侧约45米的临时站。通知到期后是否恢复，需再看Transit实时服务更新。",
+      "deck": "如果今天坐这7条线经过Edgemont，认准北移约45米的临时站牌。",
+      "lede": "如果今天坐公交经过Edgemont北行站#6250，Calgary Transit的临时站通知目前仍有效，记录的结束时间是12月10日23:59。原站北侧约45米设有临时上车点；通知到期不等于站点一定会立刻恢复，出门前再查线路实时更新。",
       "sections": [
         {
-          "heading": "维修影响与饮水情况",
+          "heading": "今天的临时上车点和受影响线路",
           "paragraphs": [
-            "市府11月13日公告曾说，Edgemont、Hamptons、Citadel、Hawkwood和Arbour Lake部分住户施工期间可能低水压，供水符合监管标准、可饮用。该公告未确认最终完工日期。"
+            "Transit GTFS通知写明，Edgemont北行站#6250临时关闭，路线54、77、129、154、704、706和818使用原站北侧约45米的临时站。通知区间从11月13日早上7点开始，到12月10日23:59结束。",
+            "该通知本身没有确认恢复后的第一班车或站牌安排。若在今晚通知到期后出行，请以Calgary Transit服务更新、路线查询和现场站牌为准。"
           ],
           "links": [
             {
-              "label": "卡城市府：Edgemont 水管维修及低水压公告",
-              "url": "https://newsroom.calgary.ca/water-use-stays-in-the-green-zone-as-connection-work-progresses-on-new-bearspaw-south-feeder-main/"
-            }
-          ]
-        },
-        {
-          "heading": "公交临时站点和线路",
-          "paragraphs": [
-            "Calgary Transit 页面仍列54、77、129、154、704、706和818受影响，北行站#6250停用，替代站在北侧约45米。该记录的结构化结束时间列为11月28日23:59，但同一条说明文字称封闭“直到另行通知”；目前不能据此承诺某个具体解封时刻。"
-          ],
-          "links": [
-            {
-              "label": "Calgary Transit：当前服务更新数据（GTFS 列表）",
+              "label": "Calgary Transit当前GTFS临时通知",
               "url": "https://www.calgarytransit.com/content/transit/en/home/lists/GTFS-list.html"
             },
             {
-              "label": "Calgary Transit：实时服务更新",
-              "url": "https://www.calgarytransit.com/content/transit/en/home/service-updates.html"
+              "label": "Calgary Transit服务更新",
+              "url": "https://transit-prd.calgary.ca/content/transit/en/home/service-updates.html"
             }
           ]
         }
       ],
-      "takeaway": "路线和临时站点仍列在官方更新中；结束时间字段与说明文字冲突，请出发前查看实时更新和现场标志。",
-      "sourceType": "市府水管维修公告与公交实时服务更新",
-      "source": "The City of Calgary；Calgary Transit",
+      "takeaway": "截至12月10日23:59，Edgemont北行站#6250临时关闭通知仍有效；7条线路改用北侧约45米临时站。通知到期后的恢复情况尚未确认。",
+      "sourceType": "公交临时站点调整",
+      "source": "Calgary Transit",
       "author": "The City of Calgary；Calgary Transit",
-      "url": "https://newsroom.calgary.ca/water-use-stays-in-the-green-zone-as-connection-work-progresses-on-new-bearspaw-south-feeder-main/",
+      "url": "https://www.calgarytransit.com/content/transit/en/home/service-updates.html",
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-11-26",
-        "reason": "重新核对市府维修公告与 Calgary Transit 当前 GTFS；未确认与维修直接相关的来源预览图，保留纯文字卡片。"
+        "checkedAt": "2026-12-09",
+        "reason": "Transit服务页没有与该临时站点直接相关的预览图，使用纯文字来源卡。"
       },
       "sourceEmbed": {
-        "url": "https://newsroom.calgary.ca/water-use-stays-in-the-green-zone-as-connection-work-progresses-on-new-bearspaw-south-feeder-main/",
-        "title": "Water use stays in the green zone as connection work progresses on new Bearspaw South Feeder Main",
-        "publisher": "The City of Calgary",
+        "url": "https://www.calgarytransit.com/content/transit/en/home/service-updates.html",
+        "title": "Service Updates",
+        "publisher": "Calgary Transit",
         "thumbnail": null,
         "thumbnailAlt": null
       }
@@ -2928,56 +3881,46 @@
     {
       "id": "bearspaw-week2-water-update-20261113",
       "date": "2026-11-13",
-      "dateLabel": "11月13日整理 · 12月1日复核",
-      "sourceDate": "Calgary Transit 官方GTFS页面于2026-11-28仍列83 Street周边53路临时站点及道路封闭通知，结构化结束时间为2026-12-31 23:59；说明文字称路线721可能延误。市府工程进度另见11月23日公告。",
-      "verifiedAt": "2026-12-01",
+      "dateLabel": "11月13日整理 · 12月9日市府工程状态复核",
+      "sourceDate": "卡城市府于2026-12-07发布的管线进度仍称Bowness施工期间有间歇性道路封闭；卡村于2026-12-09复核该公告。",
+      "verifiedAt": "2026-12-09",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "Bowness 83 Street 管线施工仍影响53路站点：721路也可能延误",
-      "summary": "Calgary Transit 当前页面仍列83 Street与Bowness Road至33 Avenue NW一带施工：53路两站关闭并使用临时站，721路可能延误。当前结构化时段列至12月31日，但实际出行仍应核对当天线路信息和现场标志。",
-      "deck": "旧通知不只是道路消息：公交列表目前仍列53路改站和721路延误提示。",
-      "lede": "Bowness 83 Street附近的主管线施工仍在公交服务更新里。Calgary Transit当前列表显示53路两站临时关闭、改用替代站，721路也可能延误。",
+      "title": "Bowness管线测试期间仍有间歇封路：具体路段看现场标志",
+      "summary": "市府最新进度称，Bowness管线排水与压力测试期间仍有间歇性道路封闭，预计约再两周；具体路段和时段按现场标志及市府交通更新为准。本次未找到对应Bowness公交临时站的现行Transit通知。",
+      "deck": "道路与公交站点不是同一条通知；经过施工区先按现场标志，搭车再看Transit实时清单。",
+      "lede": "Bearspaw供水管线测试仍会影响Bowness周边出行。市府12月7日估计间歇性封路还会持续约两周；公交方面，旧的53路站点提示不能直接当成今天仍生效的路线指引。Calgary Transit目前清单另有Dalhart一带的北行53 Street站点安排，那是不同地点、影响不同路线。",
       "sections": [
         {
-          "heading": "53路临时站点仍在列表中",
+          "heading": "道路：预计间歇封闭约再两周",
           "paragraphs": [
-            "当前公交记录称83 Street NW在Bowness Road至33 Avenue一段施工，53路两站临时关闭，乘客使用Bowness Road附近替代站；721路可能延误。结构化时段列至12月31日，但市府和公交安排可能变化，出发前请查实时通知。"
+            "市府12月7日更新称，Bowness在管线排水和压力测试期间仍有间歇性道路封闭，预计约再两周。具体封闭会随施工变化，驾车、步行或骑行经过时按现场标志绕行。"
           ],
           "links": [
             {
-              "label": "Calgary Transit当前服务更新列表",
-              "url": "https://www.calgarytransit.com/content/transit/en/home/lists/GTFS-list.html"
+              "label": "市府12月7日管线与道路进度",
+              "url": "https://newsroom.calgary.ca/water-restrictions-are-anticipated-to-be-lifted-later-this-week-december/"
             },
             {
-              "label": "市府Bearspaw工程与道路影响地图",
-              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main.html"
-            },
-            {
-              "label": "市府11月23日主管线连接施工进度",
-              "url": "https://newsroom.calgary.ca/water-demand-stays-low-work-on-schedule-as-connection-of-new-feeder-main-continues/"
+              "label": "市府实时交通地图",
+              "url": "https://www.calgary.ca/roads/conditions/traffic.html"
             }
-          ]
-        },
-        {
-          "heading": "道路按现场标志通行",
-          "paragraphs": [
-            "公交临时站点和道路施工可能不是同一结束时间。驾车、步行或骑行经过时按现场标志绕行，不要把公交页面的结束字段当作道路开放确认。"
           ]
         }
       ],
-      "takeaway": "当前Transit列表仍列53路临时站点和721路延误提示；结构化时段到12月31日，乘车前查实时更新。",
-      "sourceType": "供水限制与施工更新",
-      "source": "City of Calgary；Calgary Transit",
+      "takeaway": "Bowness管线排水和压力测试期间仍有间歇封路，市府预计约再两周；公交站通知未核实到对应安排，出行按实时路况和现场标志。",
+      "sourceType": "市府施工与道路提醒",
+      "source": "The City of Calgary / Calgary Transit",
       "author": "City of Calgary；Calgary Transit",
-      "url": "https://newsroom.calgary.ca/water-demand-stays-low-work-on-schedule-as-connection-of-new-feeder-main-continues/",
+      "url": "https://newsroom.calgary.ca/city-asks-residents-to-keep-saving-water-as-original-feeder-main-nears-return-to-service/",
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-11-24",
-        "reason": "重新核对市府11月23日施工更新和 Calgary Transit 当前GTFS；未确认直接对应的新闻预览图，使用纯文字卡片。"
+        "checkedAt": "2026-12-07",
+        "reason": "市府12月4日工程更新和Calgary Transit当前GTFS均为文字状态，未见与此更新直接相关的预览图，使用纯文字来源卡。"
       },
       "sourceEmbed": {
-        "url": "https://newsroom.calgary.ca/water-demand-stays-low-work-on-schedule-as-connection-of-new-feeder-main-continues/",
-        "title": "Water demand stays low, work on schedule as connection of new feeder main continues",
+        "url": "https://newsroom.calgary.ca/city-asks-residents-to-keep-saving-water-as-original-feeder-main-nears-return-to-service/",
+        "title": "City asks residents to keep saving water as original feeder main nears return to service",
         "publisher": "The City of Calgary",
         "thumbnail": null,
         "thumbnailAlt": null
@@ -3319,57 +4262,59 @@
       }
     },
     {
-      "id": "bearspaw-water-stage4-nov11-2026",
+      "id": "remembrance-day-transit-archive-20261111",
       "date": "2026-11-11",
-      "dateLabel": "11月11日整理 · 11月28日复核",
-      "sourceDate": "市府限水页面于2026-11-28仍说明WinSport每晚最多300万升造雪的许可有条件、可撤回，且第四级限水仍有效。",
-      "verifiedAt": "2026-11-28",
-      "category": "生活提醒",
+      "dateLabel": "目标日期补档 · 实际核对日期 2026-12-09",
+      "sourceDate": "Calgary Transit于2026-11-11 Remembrance Day服务公告列出周六班次及退伍军人免费乘车条件；卡城市府于2026-11-10发布当日服务说明；卡村于2026-12-09回查。",
+      "verifiedAt": "2026-12-09",
+      "category": "公共服务资讯",
       "categoryClass": "official",
-      "title": "卡城仍在第四级限水：WinSport获准有条件夜间造雪",
-      "summary": "市府11月23日更新：周日用水4.90亿升，仍低于5亿升目标；第四级限水没有解除，户外用水仍暂停。市府允许 WinSport 在天气允许时每晚最多用300万升造雪，并可随时撤回。",
-      "deck": "WinSport 的个别许可不代表一般住户可以户外用水；全市第四级限制仍有效。",
-      "lede": "卡城周日用水量仍在市府目标内，但第四级限水没有解除。市府给 WinSport 一项有条件的造雪许可；一般住户的户外用水限制照旧。",
+      "title": "补档｜11月11日公交按周六班次运行，退伍军人和家属免费乘车",
+      "summary": "这张历史补档记录11月11日阵亡将士纪念日的公交安排：公交、CTrain和On Demand按周六班次运行；穿制服或出示退伍军人身份证件的退伍军人及随行家属可免费乘车。",
+      "deck": "日期已经过去，这条作为服务档案保存，不是当前出行提醒。",
+      "lede": "补档说明：这条归入2026年11月11日日期组，实际核对日为2026年12月9日。Calgary Transit当日按周六班次运行，符合条件的退伍军人及随行家属可免费乘车；现在这条只作历史记录。",
       "sections": [
         {
-          "heading": "周日用水4.90亿升，限制仍在",
+          "heading": "当日服务怎么安排",
           "paragraphs": [
-            "市府11月23日公布，周日卡城用水4.90亿升，低于每天5亿升的目标。市府当前页面仍明确写明全市第四级限水有效，户外用水不允许，并要求居民继续节约室内用水。"
-          ]
-        },
-        {
-          "heading": "WinSport是有条件的个别例外",
-          "paragraphs": [
-            "市府说明，天气允许时，WinSport每晚可最多使用300万升水造雪；市府会密切监测系统和用水情况，条件变化时可以撤回许可。即使限水之后解除，WinSport在主管线完全投入使用及系统调整完成前，造雪能力仍约为满负荷的40%。这不是对其他场地或住户的普遍放宽。"
+            "Calgary Transit的2026年阵亡将士纪念日公告写明，11月11日公交、CTrain和On Demand按周六班次运行。具体班次可用Transit Trip Planner按当日日期查询。"
           ],
           "links": [
             {
-              "label": "市府：第四级限水规则及WinSport许可说明",
-              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html"
-            },
+              "label": "Calgary Transit 2026年11月11日服务公告",
+              "url": "https://transit-prd.calgary.ca/news/remembrance-day-2026.html"
+            }
+          ]
+        },
+        {
+          "heading": "谁可以免费乘车",
+          "paragraphs": [
+            "公告称，退伍军人及随行家属当天可免费乘车；退伍军人需穿制服或出示退伍军人身份证件。该安排仅对应2026年11月11日，不代表其他日期也免费。"
+          ],
+          "links": [
             {
-              "label": "市府11月23日工程与用水更新",
-              "url": "https://newsroom.calgary.ca/water-demand-stays-low-work-on-schedule-as-connection-of-new-feeder-main-continues/"
+              "label": "卡城市府阵亡将士纪念日服务说明",
+              "url": "https://newsroom.calgary.ca/city-services-remembrance-day-2026/"
             }
           ]
         }
       ],
-      "takeaway": "第四级限水仍在全市生效，户外用水仍暂停；WinSport获准在天气允许时每晚最多使用300万升造雪，许可可能因供水状况变化而撤回。",
-      "sourceType": "市府供水工程与限水公告",
-      "source": "The City of Calgary",
-      "author": "The City of Calgary",
-      "url": "https://newsroom.calgary.ca/water-demand-stays-low-work-on-schedule-as-connection-of-new-feeder-main-continues/",
-      "imageAttempt": {
-        "status": "embedded-source-card",
-        "checkedAt": "2026-11-24",
-        "reason": "市府11月23日更新附有主管线施工现场照片，图片直接对应本篇供水工程；来源卡远程显示原图并链接回市府公告。"
-      },
+      "takeaway": "历史记录：2026年11月11日公交按周六班次运行，符合条件的退伍军人及随行家属免费乘车；该安排已过期。",
+      "sourceType": "目标日期历史补档：节日公交安排",
+      "source": "Calgary Transit；The City of Calgary",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://transit-prd.calgary.ca/news/remembrance-day-2026.html",
       "sourceEmbed": {
-        "url": "https://newsroom.calgary.ca/water-demand-stays-low-work-on-schedule-as-connection-of-new-feeder-main-continues/",
-        "title": "Water demand stays low, work on schedule as connection of new feeder main continues",
-        "publisher": "The City of Calgary",
-        "thumbnail": "https://content.presspage.com/uploads/1485/07cb572a-8d6e-4183-a16d-c8e44bbdacdf/1920_waterdemandnov.23.jpg?10000",
-        "thumbnailAlt": "Bearspaw South Feeder Main施工现场"
+        "url": "https://transit-prd.calgary.ca/news/remembrance-day-2026.html",
+        "title": "Remembrance Day Service 2026",
+        "publisher": "Calgary Transit",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-09",
+        "reason": "官方公交公告没有确认与服务变化直接相关且可用的预览图，使用纯文字来源卡。"
       }
     },
     {
@@ -4988,9 +5933,9 @@
     {
       "id": "green-cart-winter-schedule-20261101",
       "date": "2026-11-01",
-      "dateLabel": "11月1日整理 · 12月1日复核",
-      "sourceDate": "卡城市府Green Cart当前页面于2026-11-28仍说明单户住宅11月至次年3月每两周收集一次。",
-      "verifiedAt": "2026-12-01",
+      "dateLabel": "11月1日整理 · 12月7日官方状态复核",
+      "sourceDate": "卡城市府Green Cart页面于2026-12-07仍说明单户住宅11月至次年3月每两周收集一次；卡村于2026-12-07复核。",
+      "verifiedAt": "2026-12-07",
       "category": "生活提醒",
       "categoryClass": "official",
       "title": "Green Cart 冬季转为每两周收集：具体日期按地址查询",
@@ -5001,7 +5946,7 @@
         {
           "heading": "冬季班次怎么变",
           "paragraphs": [
-            "市府说明，独立屋住宅使用 Green Cart 服务；每年4月至10月每周收集，11月至次年3月改为每两周一次。冬季日程从11月开始。"
+            "市府当前页面说明，单户住宅Green Cart每年4月至10月每周收集，11月至次年3月每两周收集一次。卡村于12月7日复核，该冬季频率仍适用。"
           ],
           "links": [
             {
@@ -5030,7 +5975,7 @@
       "url": "https://www.calgary.ca/waste/residential/green-cart.html",
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-07",
         "reason": "使用原文来源卡片；未确认与冬季收集日程直接相关且合适的预览图，因此不放图片。"
       },
       "sourceEmbed": {
@@ -5458,65 +6403,46 @@
     {
       "id": "parkdale-water-repairs-20261029",
       "date": "2026-10-29",
-      "dateLabel": "10月29日整理 · 12月1日复核",
-      "sourceDate": "市府11月30日称Parkdale路面与路缘修复继续，若进度顺利本周移除当前车道封闭，之后约一周在9:00–15:00安排临时单车道封闭；Calgary Transit当前列表仍列路线1、9、90、104改站至2026-12-02 22:00 Alberta Time。",
-      "verifiedAt": "2026-12-01",
+      "dateLabel": "10月29日整理 · 12月9日市府工程状态复核",
+      "sourceDate": "卡城市府Parkdale工程页于2026-12-09显示六处维修已完成五处，最后一处因附近阀门漏水推迟至2027年初；页面称施工设备暂时撤出、步道恢复。",
+      "verifiedAt": "2026-12-09",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "Parkdale 五处铺管已完成、路面仍在修复：4条公交改站至12月2日",
-      "summary": "市府11月30日称Parkdale当前车道封闭预计本周移除，之后约一周仍可能在9:00–15:00出现临时单车道封闭；Transit列表仍列路线1、9、90、104的临时站点调整至12月2日22:00。公交乘客按实时线路与现场标志确认上车位置。",
-      "deck": "铺管结束不等于道路和步道都开放；市府预计下周末前恢复正常车流，公交记录仍列至12月2日晚。",
-      "lede": "Parkdale 的五处铺管已经完成，但回填、修路和出行绕行还在继续。市府11月25日预计 Parkdale Boulevard 下周末前恢复常规车流；Calgary Transit 当前页面仍列四条公交路线调整到12月2日晚上。",
+      "title": "Parkdale六处管线维修完成五处：最后一处改到2027年初",
+      "summary": "Parkdale沿线六处管线维修已完成五处；最后一处因附近阀门漏水延至2027年初。市府说施工设备暂时撤出、步道恢复；下一阶段开工前会通知居民。",
+      "deck": "之前的施工安排已经变了：五处收尾完成，最后一处要等到明年初。",
+      "lede": "Parkdale这段管线维修先告一段落了：市府最新页面说，六处维修完成五处，最后一处因附近阀门漏水要等到2027年初。施工设备会暂时撤走、步道恢复；重新开工前，市府会再通知居民。",
       "sections": [
         {
-          "heading": "工程进度到了回填和修复",
+          "heading": "最后一处维修延期到明年初",
           "paragraphs": [
-            "市府11月25日更新称，Parkdale Boulevard 和 Memorial Drive NW沿线五处铺管已完成，正在回填并修复路面；Parkdale Boulevard 预计在下周末前恢复常规车流。这个预计不等于当下已开放，开车、步行或骑车仍应按现场标志及市府工程图绕行。"
+            "市府工程页说，Shaganappi与Memorial泵站之间六处维修已完成五处。附近阀门漏水导致最后一处延后，施工队计划2027年初回到22 Street NW附近的Broadview Park完成。",
+            "设备暂时撤出、步道恢复；居民会在施工队回来前收到通知。页面没有给出复工的具体日期。"
           ],
           "links": [
             {
-              "label": "市府11月25日：工程进度与水量",
-              "url": "https://newsroom.calgary.ca/water-use-stays-in-green-zone-as-feeder-main-connection-work-reaches-final-stages/"
-            },
-            {
-              "label": "市府 Bearspaw 工程与绕行图",
-              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main.html"
-            }
-          ]
-        },
-        {
-          "heading": "公交改站仍列到12月2日晚",
-          "paragraphs": [
-            "Calgary Transit 当前列表将东向 Parkdale Boulevard 施工及站点调整列至12月2日22:00，影响1、9、90、104路。临时站包括东向 Parkdale Blvd @ 29 St；各线路替代点不同，出发前查当天服务更新。"
-          ],
-          "links": [
-            {
-              "label": "Calgary Transit：当前公交服务更新",
-              "url": "https://www.calgarytransit.com/home.html"
-            },
-            {
-              "label": "市府实时路况",
-              "url": "https://www.calgary.ca/roads/conditions/traffic.html"
+              "label": "市府Parkdale六处维修进度",
+              "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/bearspaw-south-feeder-main-parkdale-boulevard-repairs.html"
             }
           ]
         }
       ],
-      "takeaway": "市府称五处铺管完成但路面修复仍继续；公交1、9、90、104当前列至12月2日22:00，出行前查现场和实时更新。",
-      "sourceType": "市府公告",
+      "takeaway": "Parkdale六处维修完成五处，最后一处推迟到2027年初；设备暂时撤出、步道恢复，复工日期未定。",
+      "sourceType": "市府施工进度",
       "source": "The City of Calgary；Calgary Transit",
       "author": "The City of Calgary；Calgary Transit",
-      "url": "https://newsroom.calgary.ca/water-use-stays-in-green-zone-as-feeder-main-connection-work-reaches-final-stages/",
+      "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/bearspaw-south-feeder-main-parkdale-boulevard-repairs.html",
       "sourceEmbed": {
-        "url": "https://newsroom.calgary.ca/water-use-stays-in-green-zone-as-feeder-main-connection-work-reaches-final-stages/",
-        "title": "Water use stays in green zone as feeder main connection work reaches final stages",
+        "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/bearspaw-south-feeder-main-parkdale-boulevard-repairs.html",
+        "title": "Bearspaw South Feeder Main Parkdale Boulevard Repairs",
         "publisher": "The City of Calgary",
         "thumbnail": null,
         "thumbnailAlt": null
       },
       "imageAttempt": {
         "status": "text-source-card",
-        "checkedAt": "2026-11-26",
-        "reason": "核对市府11月25日工程更新及Calgary Transit当前路线列表；没有确认与Parkdale现场直接对应且适合作为来源预览的图片。"
+        "checkedAt": "2026-12-09",
+        "reason": "市府工程页有施工照片但不是本次新进度的预览图；不拿历史施工照冒充当前现场，使用纯文字来源卡。"
       }
     },
     {
@@ -7080,6 +8006,179 @@
         "publisher": "Calgary Police Service",
         "thumbnail": null,
         "thumbnailAlt": null
+      }
+    },
+    {
+      "id": "enmax-default-rate-2027-calgary-20261207",
+      "date": "2026-12-07",
+      "dateLabel": "12月7日 · 电费与生活开支",
+      "sourceDate": "阿省Utilities Consumer Advocate当前电价表列出2027-01-01至2028-12-31 ENMAX Power辖区RoLR为10.85¢/kWh；当前费率适用至2026-12-31。卡村于2026-12-07核对。",
+      "verifiedAt": "2026-12-07",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城ENMAX默认电价明年降到10.85分：先看账单是不是RoLR",
+      "summary": "如果你在ENMAX Power辖区、用电走默认的Rate of Last Resort，电能费会从目前的12.06分/度降到明年10.85分/度。它只算电能费，配送费和账单费用不包含在内。",
+      "deck": "这次降的是默认电能费；是不是轮到你，先看账单上的费率名称。",
+      "lede": "家里没签固定电价、一直用默认电价的，可以留意一下：ENMAX Power辖区的默认电价从2027年1月起降到每度10.85分。先翻电费账单找“Rate of Last Resort”或“RoLR”；如果你签的是固定合约，这次调整不一定适用于你。",
+      "sections": [
+        {
+          "heading": "先确认你用的是什么费率",
+          "paragraphs": [
+            "阿省Utilities Consumer Advocate说明，Rate of Last Resort（RoLR，原RRO）是没有签竞争性电价合约时的默认电价。账单上会写RoLR；如果你用固定合约或其他零售计划，不要直接把这项数字套到自己身上。"
+          ],
+          "links": [
+            {
+              "label": "阿省消费者权益倡导办公室：RoLR说明及新费率",
+              "url": "https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/rate-of-last-resort/"
+            },
+            {
+              "label": "阿省当前及新默认电价表",
+              "url": "https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/default-rates/"
+            }
+          ]
+        },
+        {
+          "heading": "下降的是电能费，不是整张账单",
+          "paragraphs": [
+            "目前RoLR适用到2026年12月31日；2027年1月1日至2028年12月31日，ENMAX Power辖区新费率为10.85¢/kWh。当前费率为12.06¢/kWh，电能部分每度少1.21分。",
+            "配送和账单费用另计。想看换计划会不会更省，可把账单上的用量与费率放进阿省的Cost Comparison Tool比较；不要只拿10.85分和整张账单总额对比。"
+          ],
+          "links": [
+            {
+              "label": "阿省公用事业费率比较工具",
+              "url": "https://ucahelps.alberta.ca/cost-comparison-tool/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "先看账单有没有“RoLR”。若适用，ENMAX Power辖区的默认电能费将于2027年1月降到10.85分/度；配送等费用另算。",
+      "sourceType": "电费费率更新",
+      "source": "Utilities Consumer Advocate / Alberta Utilities Commission",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/rate-of-last-resort/",
+      "sourceEmbed": {
+        "url": "https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/default-rates/",
+        "title": "Default rates",
+        "publisher": "Utilities Consumer Advocate, Government of Alberta",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-07",
+        "reason": "省府费率表是文字数据页，没有与卡城默认费率直接相关的预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "calgary-escooter-holiday-buying-guide-20261207",
+      "date": "2026-12-07",
+      "dateLabel": "12月7日 · 节日电动代步车选购指南",
+      "sourceDate": "卡城市府于2026-11-26发布节日购买提醒；受伤数据为阿省2026年4月至8月急诊/紧急诊疗统计。卡村于2026-12-07复核。",
+      "verifiedAt": "2026-12-07",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "想买电动滑板车当礼物？卡城提醒先查能不能合法骑",
+      "summary": "卡城市府提醒，买电动滑板车前先查具体车型和计划骑行地点；目前市府在等阿省新框架，规则预计2027年变化，但细节尚未定。",
+      "deck": "别只看续航和折叠不折叠，先确认这台车能在哪些路面合法使用。",
+      "lede": "最近在给自己或家里年轻人挑电动滑板车？卡城市府说，买到车不代表能在想骑的地方合法骑。先查车型和骑行地点；阿省新规则预计2027年出台，细节还没定。",
+      "sections": [
+        {
+          "heading": "买之前先过这三关",
+          "paragraphs": [
+            "先确定具体型号，再核对它目前能不能上你计划走的路。别默认人行道、自行车道、步道和车道都能骑，设备类别不同，规定也可能不同。",
+            "如果是给未成年人，市府建议家长把车型、骑行地点和孩子实际操作能力一起考虑；头盔有帮助，但不代表骑行风险消失。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府电动滑板车安全与现行提醒",
+              "url": "https://www.calgary.ca/roads/safety/escooter-safety.html"
+            }
+          ]
+        },
+        {
+          "heading": "规则还可能变，先别押注某个年龄或路权",
+          "paragraphs": [
+            "市府11月26日说，正在等待阿省电动出行框架，同时准备地方附例；新规预计2027年影响可骑设备、年龄要求或地点，但截至本次核对，具体细则未公布。",
+            "市府引用的阿省数据说，2026年4月至8月卡城电动滑板车相关急诊或紧急诊疗就诊有755次，接近上一年全年797次。买之前先把官方规则页和你常去的路线对一遍。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府新闻稿（2026-11-26）",
+              "url": "https://newsroom.calgary.ca/e-scooters-are-not-toys-consider-safety-and-upcoming-rule-changes-before-purchasing-this-holiday-season/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "电动滑板车不是买来就能随处骑。先核对车型、路线和现行规定；阿省及卡城的新规则预计2027年变化，细节还没公布。",
+      "sourceType": "节日电动出行选购指南",
+      "source": "The City of Calgary",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://newsroom.calgary.ca/e-scooters-are-not-toys-consider-safety-and-upcoming-rule-changes-before-purchasing-this-holiday-season/",
+      "sourceEmbed": {
+        "url": "https://newsroom.calgary.ca/e-scooters-are-not-toys-consider-safety-and-upcoming-rule-changes-before-purchasing-this-holiday-season/",
+        "title": "E-scooters are not toys: consider safety and upcoming rule changes before purchasing this holiday season",
+        "publisher": "The City of Calgary",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-07",
+        "reason": "市府新闻稿未提供与该本地安全提醒直接相关的可用预览图，使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "cpkc-holiday-train-anderson-20261207",
+      "date": "2026-12-07",
+      "dateLabel": "12月7日 · 免费现场演出",
+      "sourceDate": "Calgary Transit于2026年发布CPKC Holiday Train卡城站信息；官方页列活动日期为2026-12-11。卡村于2026-12-07核对。",
+      "verifiedAt": "2026-12-07",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "圣诞列车周五到Anderson站：半小时免费现场演出",
+      "summary": "12月11日（周五）晚上7点，CPKC Holiday Train将在Anderson CTrain站举办约30分钟免费演出，Sam Roberts Band和Owen Riegling出演。停车位很少，红线列车和公交环线照常运行。",
+      "deck": "不用买演出票；想去的话搭红线更省心，现场也可捐现金或不易变质的食品。",
+      "lede": "周五想看一场免费的户外演出，可以去Anderson站等CPKC Holiday Train。Calgary Transit列出的开演时间是12月11日19:00，Sam Roberts Band和Owen Riegling演出约半小时；语言资料未说明，别预设有中文服务。",
+      "sections": [
+        {
+          "heading": "时间、地点和演出阵容",
+          "paragraphs": [
+            "CPKC Holiday Train周五12月11日到Anderson CTrain Station，列车抵达后约19:00开始演出，时长约30分钟。Calgary Transit列出的演出者是Sam Roberts Band与Owen Riegling。主办信息未标出中文服务或演出语言安排。"
+          ],
+          "links": [
+            {
+              "label": "Calgary Transit卡城站活动及交通说明",
+              "url": "https://transit-prd.calgary.ca/news/CPKC-holiday-train-2026.html"
+            },
+            {
+              "label": "CPKC Holiday Train 2026官方巡演信息",
+              "url": "https://www.cpkcr.com/content/cpkc/ca/en/community/HolidayTrain.html"
+            }
+          ]
+        },
+        {
+          "heading": "免费入场，停车位有限",
+          "paragraphs": [
+            "现场演出免费；官方鼓励捐现金或不易变质的食品，支持沿线食物银行。Anderson站停车空间非常有限，Calgary Transit建议搭车前往；活动期间红线CTrain和Anderson公交环线照常运行。"
+          ]
+        }
+      ],
+      "takeaway": "12月11日19:00，Anderson站有CPKC Holiday Train免费演出，约30分钟；停车有限，建议搭红线，现场语言未确认。",
+      "sourceType": "公共节庆演出",
+      "source": "Calgary Transit / CPKC",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://transit-prd.calgary.ca/news/CPKC-holiday-train-2026.html",
+      "sourceEmbed": {
+        "url": "https://transit-prd.calgary.ca/news/CPKC-holiday-train-2026.html",
+        "title": "Take Calgary Transit to see CPKC’s 2026 Holiday Train!",
+        "publisher": "Calgary Transit",
+        "thumbnail": "https://transit-prd.calgary.ca/news/CPKC-holiday-train-2026/_jcr_content/root/articleEnginemaincontentpar/responsivegrid/image.img.jpeg/1796334438536/cpkc-holiday-train-new.jpeg",
+        "thumbnailAlt": "CPKC Holiday Train在夜间演出的列车"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-07",
+        "reason": "Calgary Transit官方活动页提供CPKC Holiday Train演出现场专属图片，来源卡链接至活动与交通信息。"
       }
     }
   ]
