@@ -1,8 +1,241 @@
 {
-  "updatedAt": "2026-12-09",
-  "updatedLabel": "2026年12月9日 · 今日4篇（资讯2、吃喝玩乐2） + 1条常驻Tracker",
+  "updatedAt": "2026-12-10",
+  "updatedLabel": "2026年12月10日 · 今日4篇（资讯2、吃喝玩乐2） + 1条常驻Tracker",
   "editionNote": "本次日期组：2026-12-07新增4张独立文章卡片，资讯2、吃喝玩乐2；另有1篇海底捞常驻Tracker，首页以单行窄卡显示，不计入每日卡片数，并继续在同一文章追加核对记录。中文入口：查阅KaCheng卡城新闻页、52卡尔加里首页、唐人街活动日历、卡城中华文化中心活动页及CCECA活动页；其中能读到的相关内容不是当前适合35岁以下中文读者的近期特别活动，普通市集、固定课程、老人日常活动及旧列表未采用。Life Calgary本轮打不开；calgary.cn重定向到无关页面；卡尔加里微生活搜索结果未找到近期可核验新闻；canadawelife与fanta7kaerjiali未在微信内查看，不能声称读过近期推送。中文线索：KaCheng关于ENMAX默认电价的近期资讯；其余故事均直接回到官方来源核对。英文/一手来源：阿省Utilities Consumer Advocate/Alberta Utilities Commission的Rate of Last Resort费率表；卡城市府11月26日电动滑板车节日购买安全提醒；Calgary Flames官方主题赛程、Ticketmaster官方场次页；Calgary Transit的CPKC Holiday Train卡城站活动页及CPKC巡演页。搜索到的Christmas市场和商家摊位活动未选，因不符合本轮年龄/体验定位或缺少明确的特别公共价值；跨文化活动如受众交集不明确不自动发布，留待用户review。图片仅采用Flames官方赛程图和Calgary Transit活动页的CPKC列车现场图；两项资讯没有直接相关图片，使用纯文字来源卡。海底捞：卡城市府营业执照API于12月7日仍列Licensed（首次签发11月2日），只证明许可记录；Prospect Human Services页面仍列12月8日14:00–17:00 Northland Village店址招聘会，这是合作机构活动，不是店方开业公告；Haidilao Canada Linktree仍列Brentwood预约/排队入口但无可确认营业状态。开业日、是否营业、营业时间、价格、菜单和实时排队均未确认。常驻Tracker ID仍为haidilao-northland-20261028，首页单行显示“海底捞Northland店：明天招聘会，开业未确认”，没有另发每日海底捞卡。旧提醒：市府12月6日限水页仍列Stage 4有效，预计本周解除但尚未正式解除；Parkdale工程页列车道与步道绕行到12月，市府12月4日说9:00–15:00单车道预计再一周；Canyon Meadows电梯官方页列停运至12月19日并有接驳；Edgemont北行站#6250临时移站及7线通知由GTFS延至12月8日23:59；Bowness市府称间歇封路预计再两周，但Transit旧53路通知不在12月7日现行清单，卡片已改为区分道路与公交状态；Green Cart冬季单户住宅每两周收集仍有效。12月6日《冰雪奇缘》及Hitmen Teddy Bear Toss已结束，从首页数据删除。历史日期组仍有缺口：11月27日1篇，11月29、11月30、12月2、12月4没有文章组，12月5日仅2篇；本轮没有把过期活动倒写成预告，也未填未经充分复核的历史占位卡，下次从最早缺口继续。",
   "articles": [
+    {
+      "id": "bridgeland-apartment-fire-24-units-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 社区火情",
+      "sourceDate": "Calgary Fire Department于2026-12-09 18:12发布Bridgeland-Riverside公寓火情通报；卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "Bridgeland公寓火情致24户暂时离家：一人送医，起火原因仍在调查",
+      "summary": "12月9日，消防在Bridgeland-Riverside一栋公寓二楼发现明火和浓烟。全楼住户均已撤出，一人送医，24户暂时无法回家；调查仍在进行。",
+      "deck": "一场公寓火情让24户住户暂时离家，消防仍在查起火原因。",
+      "lede": "Bridgeland-Riverside一栋公寓12月9日下午发生火情，消防确认楼内住户已全部撤出，一人由急救人员送医。24户住户暂时无法回家；对附近居民来说，眼下更实际的是留意后续安置和调查消息。",
+      "sections": [
+        {
+          "heading": "消防确认楼内人员已撤出",
+          "paragraphs": [
+            "卡尔加里消防局通报，12月9日下午约1:55，消防员赶到2 Avenue NE 600号段的一栋三层多户住宅。二楼一户有明火和大量浓烟，消防员搜索所有单元后确认住户已撤出；一名来自起火单元的伤者由EHS Alberta急救人员送医。",
+            "北行Edmonton Trail在初期处置时一度封闭，消防局发布通报时已重新开放。起火原因仍由调查人员调查。"
+          ],
+          "links": [
+            {
+              "label": "卡尔加里消防局火情通报",
+              "url": "https://newsroom.calgary.ca/calgary-fire-responds-to-bridgeland-riverside-apartment-fire/"
+            }
+          ]
+        },
+        {
+          "heading": "24户暂时无法回家",
+          "paragraphs": [
+            "消防局说，楼内24户住户暂时流离失所，其中一个家庭由红十字会协助。通报没有给出住户何时能返回，也未公布起火原因；后续安排以消防局、物业和相关机构更新为准。",
+            "消防局提醒，若火势或浓烟挡住逃生路线，应尽可能关闭自己与火场之间的门并拨打911，告诉接线员自己仍在屋内，等待消防救援。"
+          ]
+        }
+      ],
+      "takeaway": "火情发生于12月9日；全楼住户已撤出，一人送医，24户暂时无法回家。起火原因仍在调查。",
+      "sourceType": "消防部门社区火情通报",
+      "source": "Calgary Fire Department",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://newsroom.calgary.ca/calgary-fire-responds-to-bridgeland-riverside-apartment-fire/",
+      "sourceEmbed": {
+        "url": "https://newsroom.calgary.ca/calgary-fire-responds-to-bridgeland-riverside-apartment-fire/",
+        "title": "Calgary Fire Responds to Bridgeland-Riverside Apartment Fire",
+        "publisher": "Calgary Fire Department",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "官方通报页未提供与本次火情直接相关的可用预览图；页面图片为通用机构标识，因此使用纯文字来源卡。"
+      }
+    },
+    {
+      "id": "calgary-budget-deadline-vote-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 市政预算表决",
+      "sourceDate": "Calgary Citizen于2026-12-10报道预算表决期限和截至12月9日晚的议会决定；Global News于2026-12-09报道住房购地基金与文体设施资金变动；卡城市府Ward 8预算工具包显示表决阶段自12月4日起持续进行。卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
+      "category": "本地资讯",
+      "categoryClass": "official",
+      "title": "卡城预算今夜到期：地税增幅暂为12.97%，议会还要继续表决",
+      "summary": "市议会必须在12月10日午夜前通过2027–2030预算。12月9日休会时，提案地税增幅为12.97%；1.8亿加元文体设施增资和削去最后1,000万加元住房购地基金均已通过修正案，但整份预算尚未最终表决。",
+      "deck": "目前看到的是表决中的方案；今晚议会还得决定整份四年预算。",
+      "lede": "卡城市议会的2027–2030预算表决期限是12月10日午夜。12月9日休会时，2027年地税增幅提案已从15%降到12.97%，但整份预算仍有修正案要表决；目前通过的项目调整，也不等于最终预算已经生效。",
+      "sections": [
+        {
+          "heading": "地税数字还不是最终账单",
+          "paragraphs": [
+            "Calgary Citizen在12月10日报道，议会周三晚休会时，2027年地税增幅提案为12.97%，预算表决须在周四午夜前完成。市府原先的15%方案按典型独立屋估算，市政地税每月约增加37元；最终比例与家庭账单仍要等整份预算表决。",
+            "市府Ward 8预算工具包显示，议会在12月4日起进入逐项修正与表决阶段；市府也说明，最终预算通过后才进入后续发布与收费安排。"
+          ],
+          "links": [
+            {
+              "label": "Calgary Citizen：预算期限及12月9日表决进度（12月10日）",
+              "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands"
+            },
+            {
+              "label": "卡城市府Ward 8预算表决进度",
+              "url": "https://www.calgary.ca/council/ward-8/articles/2027-2030-budget.html"
+            }
+          ]
+        },
+        {
+          "heading": "休会前已通过的几项调整",
+          "paragraphs": [
+            "Global News报道，议会以8比7通过取消住房办公室剩余的1,000万加元购地资金；另以9比6通过为四个文体设施项目增加合计1.8亿加元。两项都是预算修正，不是整份预算的最终结果。",
+            "修正案可能继续改变预算项目和税收数字。市府预算页面与议会最终表决记录会是确认结果的入口。"
+          ],
+          "links": [
+            {
+              "label": "Global News：住房购地基金与文体设施预算修正（12月9日）",
+              "url": "https://globalnews.ca/news/12185683/calgary-council-cuts-affordable-housing-program-boosts-recreation-funding-in-budget-debate/"
+            },
+            {
+              "label": "卡城市府2027–2030预算总览",
+              "url": "https://www.calgary.ca/our-finances/2027-budget.html"
+            }
+          ]
+        }
+      ],
+      "takeaway": "截至12月9日晚，预算方案中的2027年地税增幅为12.97%；整份2027–2030预算须在12月10日午夜前完成表决，最终结果尚未确认。",
+      "sourceType": "市政预算表决进度",
+      "source": "Calgary Citizen；Global News；The City of Calgary",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands",
+      "sourceEmbed": {
+        "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands",
+        "title": "Calgary council has until midnight to pass the budget. Here’s where it stands",
+        "publisher": "Calgary Citizen",
+        "thumbnail": null,
+        "thumbnailAlt": null
+      },
+      "imageAttempt": {
+        "status": "text-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "Calgary Citizen原文预览图是通用冬日市景图，与预算表决无直接关系；使用纯文字来源卡，并在正文列出原始新闻与市府预算页。"
+      }
+    },
+    {
+      "id": "cruel-intentions-cinematheque-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 今晚电影",
+      "sourceDate": "Calgary Cinematheque主办页面列出放映日期为2026-12-10 19:00、片长97分钟及英语；卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "今晚7点，Globe Cinema放《Cruel Intentions》：97分钟英语版",
+      "summary": "Calgary Cinematheque的The Naughty List专题今晚放映1999年电影《Cruel Intentions》，地点在Globe Cinema，片长97分钟，语言为英语。主办方页面未列年龄分级；票价和余票请打开官方购票页确认。",
+      "deck": "一场有明确场次的90年代电影放映，适合想在影院重看经典青春片的人。",
+      "lede": "今晚想看一部90年代青春电影，Calgary Cinematheque在The Globe Cinema安排了《Cruel Intentions》专题放映。场次是12月10日晚上7点，片长97分钟，页面标注英语；出门前先确认官方售票页的票价和余票。",
+      "sections": [
+        {
+          "heading": "场次信息",
+          "paragraphs": [
+            "时间：12月10日（周四）19:00；地点：The Globe Cinema，617 8th Ave SW；片长97分钟；语言：英语。场次属于Calgary Cinematheque专题系列The Naughty List。主办页面没有标出年龄分级。"
+          ],
+          "links": [
+            {
+              "label": "Calgary Cinematheque官方放映与购票页面",
+              "url": "https://www.calgarycinema.org/events/CruelIntentions1999"
+            },
+            {
+              "label": "Calgary Cinematheque放映场馆地址",
+              "url": "https://www.calgarycinema.org/venue"
+            }
+          ]
+        },
+        {
+          "heading": "票价和余票以购票页为准",
+          "paragraphs": [
+            "活动页显示可以进入购票流程，但公开活动信息未直接列出本场票价或实时余票；交易可能另收手续费。页面另提到会员购买常规票可减2元。现场语言为英语，故事涉及成人关系主题。"
+          ]
+        }
+      ],
+      "takeaway": "今晚19:00，Globe Cinema放映《Cruel Intentions》（97分钟，英语）；年龄分级、票价及余票请以主办方购票页为准。",
+      "sourceType": "电影专题场次",
+      "source": "Calgary Cinematheque",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://www.calgarycinema.org/events/CruelIntentions1999",
+      "sourceEmbed": {
+        "url": "https://www.calgarycinema.org/events/CruelIntentions1999",
+        "title": "Cruel Intentions (1999)",
+        "publisher": "Calgary Cinematheque",
+        "thumbnail": "https://image.tmdb.org/t/p/original/76cCsRtQ5MJBAqoigojXsLXLJwh.jpg",
+        "thumbnailAlt": "1999年电影《Cruel Intentions》海报预览图"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "主办方活动页关联的电影海报作为直接预览图；卡片链接回主办方场次和购票信息。"
+      }
+    },
+    {
+      "id": "spruce-meadows-enchanted-20261210",
+      "date": "2026-12-10",
+      "dateLabel": "12月10日 · 周末灯光活动",
+      "sourceDate": "Spruce Meadows主办方页面列出2026-12-12至12-23、每日17:00–21:00；卡村于2026-12-10核对。",
+      "verifiedAt": "2026-12-10",
+      "category": "吃喝玩乐",
+      "categoryClass": "event",
+      "title": "Spruce Meadows灯光节周六开场：户外灯道之外，还有室内滚轴场",
+      "summary": "Enchanted Festival将于12月12日至23日每晚5–9点开放，含户外灯道、室内圣诞村和滚轴场；活动适合全年龄。12月12日场次页面仍有购票入口，具体票价和余票以官方售票页为准。",
+      "deck": "想安排周末夜间出门，可以先看这场有灯光步道和室内活动的限时节庆。",
+      "lede": "从本周六起，Spruce Meadows的Enchanted Festival连续12晚开放。除了户外灯光步道，场内还有室内圣诞村和包含在门票内的滚轴场；主办方列出的时间是每晚5点到9点，停车免费。",
+      "sections": [
+        {
+          "heading": "日期、时间和地点",
+          "paragraphs": [
+            "活动日期为12月12日至23日，每晚17:00–21:00；地点为Spruce Meadows，18011 Spruce Meadows Way SW。主办方将活动标为全年龄，现场体验以灯光步道和视觉布置为主，没有看到中文服务或讲解安排。"
+          ],
+          "links": [
+            {
+              "label": "Spruce Meadows主办方活动介绍及日程",
+              "url": "https://sprucemeadows.com/enchanted/"
+            },
+            {
+              "label": "官方购票入口（Showpass）",
+              "url": "https://sprucemeadows.com/enchanted/"
+            }
+          ]
+        },
+        {
+          "heading": "入场票包含哪些体验",
+          "paragraphs": [
+            "场内包含户外灯光步道、室内圣诞村及室内滚轴场，租用冰鞋免费；停车免费。12月12日的官方活动卡片仍显示购票入口，但主办方页面没有直接展示该场实时余票或票价，购票前请在官方入口确认。12月15日页面已标为售罄。",
+            "早鸟票页面写明销售到12月11日；一次购买4张或以上可再省20%。售票入口只认Spruce Meadows及其官方Showpass链接；现场票闸只收信用卡或借记卡。"
+          ],
+          "links": [
+            {
+              "label": "Spruce Meadows官方票务说明",
+              "url": "https://sprucemeadows.com/enchanted/"
+            }
+          ]
+        }
+      ],
+      "takeaway": "12月12–23日每晚17:00–21:00，Spruce Meadows举办全年龄灯光节；12月12日仍显示购票入口，票价和实时余票请以官方票务页为准。",
+      "sourceType": "限时节庆与夜间户外体验",
+      "source": "Spruce Meadows",
+      "author": "卡村 KACUN · AI 资讯整理",
+      "url": "https://sprucemeadows.com/enchanted/",
+      "sourceEmbed": {
+        "url": "https://sprucemeadows.com/enchanted/",
+        "title": "Enchanted Festival, powered by ATCO Energy",
+        "publisher": "Spruce Meadows",
+        "thumbnail": "https://sprucemeadows.com/data_assets/share_images/enchanted_social_share.png",
+        "thumbnailAlt": "Spruce Meadows Enchanted Festival灯光活动预览图"
+      },
+      "imageAttempt": {
+        "status": "embedded-source-card",
+        "checkedAt": "2026-12-10",
+        "reason": "Spruce Meadows主办方活动页提供与本场活动直接相关的灯光节预览图；来源卡片链接回主办方票务说明。"
+      }
+    },
     {
       "id": "calgary-budget-council-votes-20261209",
       "date": "2026-12-09",
@@ -1078,13 +1311,13 @@
     {
       "id": "haidilao-northland-20261028",
       "date": "2026-10-28",
-      "dateLabel": "持续追踪 · 最近核对2026-12-09",
-      "sourceDate": "卡城市府营业执照API于2026-12-09仍列HAIDILAO HOT POT / Licensed；Haidilao Canada官方Linktree现列Brentwood预约入口，但未见Northland正式开业公告。",
-      "verifiedAt": "2026-12-09",
+      "dateLabel": "持续追踪 · 最近核对2026-12-10",
+      "sourceDate": "卡城市府营业执照API于2026-12-10仍列HAIDILAO HOT POT / Licensed；Haidilao Canada官方Linktree列有Brentwood预约入口，但未见Northland正式开业公告。",
+      "verifiedAt": "2026-12-10",
       "category": "吃喝玩乐",
       "categoryClass": "culture",
       "title": "海底捞卡城首店追踪：Northland Village许可仍有效，营业未确认",
-      "summary": "市府牌照记录仍为Licensed；海底捞加拿大官方入口列有Brentwood预约链接，但未提供Northland店开业公告。牌照不等于已经营业，正式开业日和实际服务仍未确认。",
+      "summary": "市府牌照数据仍列Licensed；海底捞加拿大官方入口列有Brentwood预约链接，但未见Northland店开业公告。牌照不等于已经营业，Northland正式开业和接客状态仍未确认。",
       "deck": "这是一篇持续更新的追踪稿：首页一行提示链接到这里，不另发每日重复卡。",
       "lede": "Northland Village海底捞目前仍只能确认市府牌照记录有效，不能据此判断门店已经接客。品牌加拿大官方入口里可见Brentwood预约链接，但没有Northland店的正式开业日期或营业安排。",
       "sections": [
@@ -1213,9 +1446,26 @@
               "url": "https://linktr.ee/haidilaoca"
             }
           ]
+        },
+        {
+          "heading": "12月10日复核：牌照仍有效，品牌入口仍无Northland开业公告",
+          "paragraphs": [
+            "卡城市府营业执照公开数据今天查询仍列出HAIDILAO HOT POT，地址为#3140 5111 Northland Dr NW，状态Licensed，首次签发日期为11月2日，许可到期日为2027年11月1日。这个记录证明的是营业许可状态，不代表餐厅已对顾客开放。",
+            "海底捞加拿大官方Linktree仍列有Brentwood预约入口，没有列出Northland门店预约，也没有公布该店的正式开业日或营业安排。开业日、是否已接客、营业时间、菜单、价格和实时排队仍未确认。"
+          ],
+          "links": [
+            {
+              "label": "卡城市府HAIDILAO HOT POT牌照记录",
+              "url": "https://data.calgary.ca/resource/vdjc-pybd.json?$where=upper(tradename)%20like%20%27%25HAIDILAO%25%27&$limit=20"
+            },
+            {
+              "label": "Haidilao Canada官方入口",
+              "url": "https://linktr.ee/haidilaoca"
+            }
+          ]
         }
       ],
-      "takeaway": "截至12月9日，市府牌照仍列Licensed；这不等于门店已经营业。品牌官方入口未公布Northland店开业日、营业时间、菜单或价格，继续更新在这篇追踪稿。",
+      "takeaway": "截至12月10日，市府牌照仍列Licensed，但这不代表门店已经营业；品牌官方入口未公布Northland店开业日期或服务状态。",
       "sourceType": "卡城市府营业执照数据；合作机构现场招聘公告；品牌加拿大入口",
       "source": "The City of Calgary；Prospect Human Services；Haidilao Canada",
       "author": "卡村 KACUN · AI 资讯整理",
@@ -1233,8 +1483,8 @@
         "reason": "本次核对使用市府开放数据和品牌官方Linktree，均没有与Northland门店现场直接相关的可用图片；保留纯文字来源卡。"
       },
       "isTracker": true,
-      "trackerStatus": "市府牌照仍列Licensed；品牌官方入口未公布Northland开业日期或营业状态。",
-      "trackerLabel": "海底捞Northland店：许可仍列有效，开业未确认"
+      "trackerStatus": "市府牌照仍列Licensed；官方入口未见Northland开业公告，实际营业未确认。",
+      "trackerLabel": "海底捞Northland店：牌照有效，开业未确认"
     },
     {
       "id": "ties-mental-health-funding-cuts-20261126",
@@ -3526,34 +3776,35 @@
     {
       "id": "bearspaw-edgemont-pressure-work-20261114",
       "date": "2026-11-14",
-      "dateLabel": "11月14日整理 · 12月9日Transit状态复核",
-      "sourceDate": "Calgary Transit服务更新于2026-12-09仍将Edgemont北行站#6250列为临时关闭，起始于2026-11-13、截至页面核对时为until further notice；替代站在北侧约45米。",
-      "verifiedAt": "2026-12-09",
+      "dateLabel": "11月14日整理 · 12月10日Transit通知复核",
+      "sourceDate": "Calgary Transit GTFS临时通知于2026-12-10复核：站点#6250通知有效期至2026-12-10 23:59，列出7条受影响线路及约北移45米的临时站。",
+      "verifiedAt": "2026-12-10",
       "category": "生活提醒",
       "categoryClass": "official",
-      "title": "Edgemont北行站#6250仍关闭：7条公交线改用北侧临时站",
-      "summary": "Calgary Transit目前仍列北行站#6250临时关闭，路线54、77、129、154、704、706、818受影响；替代站在原站北侧约45米。官方通知目前写“另行通知”，未列恢复日。",
+      "title": "Edgemont北行站#6250临时站提醒：通知今晚到期，恢复情况待确认",
+      "summary": "Transit通知列出的有效期到12月10日23:59；路线54、77、129、154、704、706和818使用原站北侧约45米的临时站。通知到期后是否恢复，需再看Transit实时服务更新。",
       "deck": "如果今天坐这7条线经过Edgemont，认准北移约45米的临时站牌。",
-      "lede": "Edgemont北行站#6250截至12月8日早间仍列临时停用。Calgary Transit的通知写到今晚23:59；路线54、77、129、154、704、706和818使用约北移45米的临时站。通知到期后是否恢复，还要看现场站牌和Transit实时更新。",
+      "lede": "如果今天坐公交经过Edgemont北行站#6250，Calgary Transit的临时站通知目前仍有效，记录的结束时间是12月10日23:59。原站北侧约45米设有临时上车点；通知到期不等于站点一定会立刻恢复，出门前再查线路实时更新。",
       "sections": [
         {
-          "heading": "今天受影响的站点和线路",
+          "heading": "今天的临时上车点和受影响线路",
           "paragraphs": [
-            "Calgary Transit当前服务更新仍把北行Edgemont Boulevard @ Edgemont Drive NW（站点#6250）列为临时关闭，影响54、77、129、154、704、706和818路。替代站在原站北侧约45米。官方页面写的是“另行通知”，没有给出恢复日期。"
+            "Transit GTFS通知写明，Edgemont北行站#6250临时关闭，路线54、77、129、154、704、706和818使用原站北侧约45米的临时站。通知区间从11月13日早上7点开始，到12月10日23:59结束。",
+            "该通知本身没有确认恢复后的第一班车或站牌安排。若在今晚通知到期后出行，请以Calgary Transit服务更新、路线查询和现场站牌为准。"
           ],
           "links": [
             {
               "label": "Calgary Transit当前GTFS临时通知",
-              "url": "https://www.calgarytransit.com/lists/GTFS-list.html"
+              "url": "https://www.calgarytransit.com/content/transit/en/home/lists/GTFS-list.html"
             },
             {
               "label": "Calgary Transit服务更新",
-              "url": "https://www.calgarytransit.com/content/transit/en/home/service-updates.html"
+              "url": "https://transit-prd.calgary.ca/content/transit/en/home/service-updates.html"
             }
           ]
         }
       ],
-      "takeaway": "Edgemont北行站#6250仍临时关闭，7条公交线受影响；上车点改到北侧约45米，恢复日期未公布。",
+      "takeaway": "截至12月10日23:59，Edgemont北行站#6250临时关闭通知仍有效；7条线路改用北侧约45米临时站。通知到期后的恢复情况尚未确认。",
       "sourceType": "公交临时站点调整",
       "source": "Calgary Transit",
       "author": "The City of Calgary；Calgary Transit",
